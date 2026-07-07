@@ -1,0 +1,1789 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="3520" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="8.2.1"/>
+  </Asset>
+
+  <Files>
+    <File fileId="70" filename="$data/shaders/dashboardLightsShader.xml"/>
+    <File fileId="78" filename="$data/shaders/mirrorShader.xml"/>
+    <File fileId="2" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="11" filename="$data/shared/assets/assetLibraryDecals_diffuse.png"/>
+    <File fileId="12" filename="$data/shared/assets/assetLibraryDecals_normal.png"/>
+    <File fileId="13" filename="$data/shared/assets/assetLibraryDecals_specular.png"/>
+    <File fileId="7" filename="$data/shared/assets/lights/hella/hellaWorkingLightOval_01_normal.png"/>
+    <File fileId="8" filename="$data/shared/assets/lights/hella/hellaWorkingLightOval_01_specular.png"/>
+    <File fileId="9" filename="$data/shared/assets/lights/lizard/rear3ChamberLight_01_normal.png"/>
+    <File fileId="10" filename="$data/shared/assets/lights/lizard/rear3ChamberLight_01_specular.png"/>
+    <File fileId="75" filename="$data/shared/assets/lights/lizard/rearLightCircleRed_02_normal.png"/>
+    <File fileId="24" filename="$data/shared/assets/lights/lizard/workingLightSquare_01_normal.png"/>
+    <File fileId="25" filename="$data/shared/assets/lights/lizard/workingLightSquare_01_specular.png"/>
+    <File fileId="74" filename="$data/shared/assets/starfireDecals_diffuse.png"/>
+    <File fileId="72" filename="$data/shared/assets/starfire_normal.png"/>
+    <File fileId="73" filename="$data/shared/assets/starfire_specular.png"/>
+    <File fileId="54" filename="$data/shared/clearGlass03_diffuse.png"/>
+    <File fileId="6" filename="$data/shared/clearPlastic_diffuse.png"/>
+    <File fileId="17" filename="$data/shared/connectionHoses/hoses1_specular.png"/>
+    <File fileId="43" filename="$data/shared/default_normal.png"/>
+    <File fileId="26" filename="$data/shared/default_specular.png"/>
+    <File fileId="79" filename="$data/shared/window_diffuse.png"/>
+    <File fileId="41" filename="Texturas/A8800MRChain_normal.png"/>
+    <File fileId="42" filename="Texturas/A8800MRChain_specular.png"/>
+    <File fileId="27" filename="Texturas/A8800MRConveyor_diffuse.png"/>
+    <File fileId="28" filename="Texturas/A8800MRConveyor_normal.png"/>
+    <File fileId="29" filename="Texturas/A8800MRConveyor_specular.png"/>
+    <File fileId="19" filename="Wheels/A8800MRExteriorDecals_diffuse.png"/>
+    <File fileId="20" filename="Wheels/A8800MRExteriorDecals_normal.png"/>
+    <File fileId="21" filename="Wheels/A8800MRExteriorDecals_specular.png"/>
+    <File fileId="44" filename="Texturas/A8800MR_normal.png"/>
+    <File fileId="45" filename="Texturas/A8800MR_specular.png"/>
+    <File fileId="82" filename="Texturas/S790Interior_normal.png"/>
+    <File fileId="80" filename="Texturas/S790Lights_normal.png"/>
+    <File fileId="81" filename="Texturas/S790Lights_specular.png"/>
+    <File fileId="59" filename="Texturas/S790_normal.png"/>
+    <File fileId="60" filename="Texturas/S790_specular.png"/>
+    <File fileId="65" filename="Texturas/T560Decals_normal.png"/>
+    <File fileId="61" filename="Texturas/T560Interior_normal.png"/>
+    <File fileId="62" filename="Texturas/T560Interior_specular.png"/>
+    <File fileId="51" filename="Texturas/ou2Decals_diffuse.png"/>
+    <File fileId="56" filename="Texturas/Sujavel.png"/>
+    <File fileId="55" filename="Texturas//decal.png"/>
+    <File fileId="71" filename="Texturas/S600Decals_diffuse.png"/>
+    <File fileId="47" filename="Texturas/Adesivo 1.png"/>
+    <File fileId="48" filename="Texturas/Adesivo 2.png"/>
+    <File fileId="49" filename="Texturas/Adesivo 3.png"/>
+    <File fileId="30" filename="Texturas/Adesivo Geomaq.png"/>
+    <File fileId="52" filename="Texturas/Adesivo Raizen.png"/>
+    <File fileId="53" filename="Texturas/Adesivo Unnidade.png"/>
+    <File fileId="22" filename="Texturas/Adesivo.png"/>
+    <File fileId="86" filename="Texturas/Adesivo3.png"/>
+    <File fileId="87" filename="Texturas/Adesivo4.png"/>
+    <File fileId="88" filename="Texturas/Adesivo5.png"/>
+    <File fileId="34" filename="Texturas/AltaPaulista.png"/>
+    <File fileId="33" filename="Texturas/Aurotec.png"/>
+    <File fileId="83" filename="Texturas/CH 570.png"/>
+    <File fileId="85" filename="Texturas/CH 670.png"/>
+    <File fileId="63" filename="Texturas/Detail_diffuse.png"/>
+    <File fileId="67" filename="Texturas/Display 2.png"/>
+    <File fileId="68" filename="Texturas/Display 3.png"/>
+    <File fileId="66" filename="Texturas/Display.png"/>
+    <File fileId="50" filename="Texturas/GradeMotor.png"/>
+    <File fileId="16" filename="Texturas/Pirulitos.png"/>
+    <File fileId="64" filename="Texturas/S600Decals_diffuse.png"/>
+    <File fileId="84" filename="Texturas/Simbolo.png"/>
+    <File fileId="15" filename="Wheels/Sujavel.png"/>
+    <File fileId="32" filename="Texturas/Torcane.png"/>
+    <File fileId="35" filename="Texturas/Unidade 1.png"/>
+    <File fileId="36" filename="Texturas/Unidade 2.png"/>
+    <File fileId="37" filename="Texturas/Unidade 3.png"/>
+    <File fileId="38" filename="Texturas/Unidade 4.png"/>
+    <File fileId="39" filename="Texturas/Unidade 5.png"/>
+    <File fileId="40" filename="Texturas/Unidade 6.png"/>
+    <File fileId="31" filename="Texturas/Unimil.png"/>
+    <File fileId="69" filename="Texturas/int_1_COLOR.png"/>
+    <File fileId="57" filename="Texturas/marker_diffuse.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="A8800MR_mat" materialId="4" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="44"/>
+      <Glossmap fileId="45"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.025 0"/>
+      <CustomParameter name="colorMat1" value="0.5149 0.5149 0.5149 0"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="A8800MRChain_mat" materialId="5" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="41"/>
+      <Glossmap fileId="42"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat1" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat2" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat3" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat4" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat5" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat6" value="0.0399 0.0399 0.0399 0"/>
+      <CustomParameter name="colorMat7" value="0.0399 0.0399 0.0399 0"/>
+    </Material>
+    <Material name="A8800MRConveyor_mat" materialId="6" customShaderId="2" customShaderVariation="uvScroll_colorMask">
+      <Texture fileId="27"/>
+      <Normalmap fileId="28"/>
+      <Glossmap fileId="29"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="offsetUV" value="0 0 0 0"/>
+      <CustomParameter name="colorMat0" value="0.2 0.55 0.05 0"/>
+      <CustomParameter name="colorMat1" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 2"/>
+      <CustomParameter name="colorMat3" value="0.0564 0.0564 0.0564 0"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="A8800MRExteriorDecals_mat" materialId="7" alphaBlending="true" customShaderId="2" customShaderVariation="Decal">
+      <Texture fileId="19"/>
+      <Normalmap fileId="20"/>
+      <Glossmap fileId="21"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="assetLibraryDecals_mat" materialId="8" customShaderId="2" customShaderVariation="Decal_colorMask">
+      <Texture fileId="11"/>
+      <Normalmap fileId="12"/>
+      <Glossmap fileId="13"/>
+      <CustomParameter name="RDT" value="0 0 5 5"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.5 0.5 0.5 2"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="assetLibraryDecals_mat" materialId="9" customShaderId="2" customShaderVariation="Decal_colorMask">
+      <Texture fileId="11"/>
+      <Normalmap fileId="12"/>
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.0395 0.2015 0.0242 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="clearPlastic_mat" materialId="10" alphaBlending="true" customShaderId="2" customShaderVariation="staticLight">
+      <Texture fileId="6"/>
+      <Normalmap fileId="7"/>
+      <Glossmap fileId="8"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 1 1 2"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="clearPlastic_mat" materialId="11" alphaBlending="true" customShaderId="2" customShaderVariation="staticLight">
+      <Texture fileId="6"/>
+      <Normalmap fileId="9"/>
+      <Glossmap fileId="10"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="clearPlastic_mat" materialId="12" alphaBlending="true" customShaderId="2" customShaderVariation="staticLight">
+      <Texture fileId="6"/>
+      <Normalmap fileId="24"/>
+      <Glossmap fileId="25"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat1" value="0.5 0.5 0.5 2"/>
+      <CustomParameter name="colorMat2" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat3" value="1 0.25 0 28"/>
+      <CustomParameter name="colorMat4" value="0.5 0 0 28"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="clearPlastic_mat:clearPlastic_mat" materialId="13" alphaBlending="true" customShaderId="2" customShaderVariation="staticLight">
+      <Texture fileId="6"/>
+      <Normalmap fileId="75"/>
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.02 0.12 0.085 0"/>
+      <CustomParameter name="colorMat0" value="1 1 1 2"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="decal" materialId="14" alphaBlending="true" customShaderId="2">
+      <Texture fileId="55"/>
+      <Glossmap fileId="56"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="default" materialId="15" alphaBlending="true" customShaderId="2" customShaderVariation="Window">
+      <Texture fileId="79"/>
+      <Normalmap fileId="80"/>
+      <Glossmap fileId="81"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="default" materialId="16" diffuseColor="0.294118 0.294118 0.294118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.156 0.109 0.08 5"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="1 0 0 0"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="1 1 0 0"/>
+    </Material>
+    <Material name="default" materialId="17" diffuseColor="0.294118 0.294118 0.294118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 0.2 0 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="default" materialId="18" diffuseColor="0.294118 0.294118 0.294118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="59"/>
+      <Glossmap fileId="60"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.201 0.024 0"/>
+      <CustomParameter name="colorMat1" value="0.04 0.201 0.024 1"/>
+      <CustomParameter name="colorMat2" value="0.102 0.102 0.701 1"/>
+      <CustomParameter name="colorMat3" value="1 0.723 0 9"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="default" materialId="19" diffuseColor="0.294118 0.294118 0.294118 1" customShaderId="2" customShaderVariation="staticLight">
+      <Normalmap fileId="80"/>
+      <Glossmap fileId="81"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 1 1 2"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="default" materialId="20" diffuseColor="0.584314 0.584314 0.584314 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="default" materialId="21" diffuseColor="0.584314 0.584314 0.584314 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="43"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.039 0.201 0.024 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="22" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="17"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.8 0.55 0.05 1"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="23" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="17"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.8 0.55 0.05 1"/>
+      <CustomParameter name="colorMat1" value="1 1 1 3"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="24" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="0 0 0 0"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="25" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="16"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="1 1 1 3"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="26" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="27" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="1 1 1 3"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default" materialId="28" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 1"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ" materialId="29" customShaderId="2">
+      <Texture fileId="35"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="Default OBJ" materialId="30" customShaderId="2">
+      <Texture fileId="36"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="Default OBJ" materialId="31" customShaderId="2">
+      <Texture fileId="37"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="Default OBJ" materialId="32" customShaderId="2">
+      <Texture fileId="38"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="Default OBJ" materialId="33" customShaderId="2">
+      <Texture fileId="39"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="Default OBJ" materialId="34" customShaderId="2">
+      <Texture fileId="40"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="Default OBJ" materialId="35" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="17"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ" materialId="36" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="1 1 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.8 0.55 0.05 1"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ" materialId="37" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.02 0.02 0.02 0"/>
+      <CustomParameter name="colorMat1" value="0.371 0.266 0.184 11"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ" materialId="38" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ.001" materialId="39" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="1 1 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.02 0.02 0.02 0"/>
+      <CustomParameter name="colorMat1" value="0.37 0.266 0.184 11"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ.004" materialId="40" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="17"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.02 0.02 0.02 0"/>
+      <CustomParameter name="colorMat1" value="0.371 0.266 0.184 11"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Default OBJ.009" materialId="41" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat2" value="1 1 1 9"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="default_mat" materialId="42" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="43"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.8 0.55 0.05 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="i3d_default_material" materialId="43" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="1 1 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 0.3 0 11"/>
+      <CustomParameter name="colorMat1" value="0.8 0 0 11"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="icmarker_mat" materialId="44">
+      <Texture fileId="57"/>
+    </Material>
+    <Material name="INDUSTRIA" materialId="45" diffuseColor="0.00784314 0.309804 0 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="16"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat1" value="0.04 0.21 0.024 0"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="int1" materialId="46">
+      <Texture fileId="69"/>
+    </Material>
+    <Material name="JD7530Decals_mat" materialId="47" customShaderId="2">
+      <Texture fileId="63"/>
+      <Normalmap fileId="43"/>
+      <CustomParameter name="RDT" value="0 0 20 20"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="lambert1" materialId="48" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.8 0.55 0.05 0"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="Material.001" materialId="49" diffuseColor="0.8 0.8 0.8 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.7 0.7 0.7 8"/>
+      <CustomParameter name="colorMat1" value="1 0.1 0.1 1"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="mirror_mat1" materialId="50" diffuseColor="0 0 0 1" specularColor="0 1 1" customShaderId="78">
+      <Reflectionmap lodDistanceScaling="0.5" viewDistanceScaling="0.5" type="planar" scaling="1" refractiveIndex="10" bumpScale="0.1" shapesObjectMask="4294967295" lightsObjectMask="4294967295"/>
+      <CustomParameter name="reflectionScale" value="2 0 0 0"/>
+    </Material>
+    <Material name="None" materialId="51" customShaderId="2" customShaderVariation="colorMask">
+      <Texture fileId="50"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0 0.55 0.05 1"/>
+      <CustomParameter name="colorMat1" value="0 0.1 0 0"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="ou2_mat" materialId="52" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.759 0.005 0.005 0"/>
+      <CustomParameter name="colorMat1" value="0.761 0.539 0.356 31"/>
+      <CustomParameter name="colorMat2" value="0.552 0.591 0.578 5"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="ou2Decals_mat" materialId="53" customShaderId="2" customShaderVariation="Decal">
+      <Texture fileId="51"/>
+      <Normalmap fileId="43"/>
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="pasted__sideMarker_08Orange_mat1" materialId="54" diffuseColor="0.494118 0.494118 0.494118 1" alphaBlending="true" customShaderId="2" customShaderVariation="staticLight">
+      <Normalmap fileId="24"/>
+      <Glossmap fileId="25"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 1 1 2"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="rear3ChamberLight_01_mat" materialId="55" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="9"/>
+      <Glossmap fileId="10"/>
+      <CustomParameter name="RDT" value="0 0 20 20"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="rear3ChamberLight_01_mat1" materialId="56" diffuseColor="0.494118 0.494118 0.494118 1" alphaBlending="true" customShaderId="2" customShaderVariation="staticLight">
+      <Normalmap fileId="9"/>
+      <Glossmap fileId="10"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 1 1 2"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.5 0 0 2"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+      <CustomParameter name="lightControl" value="0 0 0 0"/>
+      <CustomParameter name="blinkOffset" value="0 0 1 0"/>
+    </Material>
+    <Material name="S600Decals_mat" materialId="57" alphaBlending="true" customShaderId="2" customShaderVariation="Decal">
+      <Texture fileId="64"/>
+      <Normalmap fileId="65"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="S600Decals_mat8" materialId="58" alphaBlending="true" customShaderId="70">
+      <Texture fileId="64"/>
+      <Custommap name="mEmissiveMap" fileId="71"/>
+      <CustomParameter name="lightControl" value="0.5 0 0 0"/>
+    </Material>
+    <Material name="S600Interior_mat" materialId="59" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.991 0 0 0"/>
+      <CustomParameter name="colorMat1" value="0.947 0.1357 0 1"/>
+      <CustomParameter name="colorMat2" value="0.485 0.7231 0 0"/>
+      <CustomParameter name="colorMat3" value="0.107 0.0953 0.095 1"/>
+      <CustomParameter name="colorMat4" value="0.31 0.28 0.235 12"/>
+      <CustomParameter name="colorMat5" value="0.635 0.565 0.4734 1"/>
+      <CustomParameter name="colorMat6" value="0.635 0.565 0.4734 38"/>
+      <CustomParameter name="colorMat7" value="0.13 0.105 0.095 1"/>
+    </Material>
+    <Material name="S600Interior_mat" materialId="60" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="1 1 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.991 0 0 0"/>
+      <CustomParameter name="colorMat1" value="0.947 0.1357 0 1"/>
+      <CustomParameter name="colorMat2" value="0.485 0.7231 0 0"/>
+      <CustomParameter name="colorMat3" value="0.107 0.0953 0.095 1"/>
+      <CustomParameter name="colorMat4" value="0.2 0.18 0.15 10"/>
+      <CustomParameter name="colorMat5" value="0.635 0.565 0.4734 1"/>
+      <CustomParameter name="colorMat6" value="0.635 0.565 0.4734 38"/>
+      <CustomParameter name="colorMat7" value="0.13 0.105 0.095 1"/>
+    </Material>
+    <Material name="S600Interior_mat" materialId="61" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="61"/>
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.991 0 0 0"/>
+      <CustomParameter name="colorMat1" value="0.947 0.1357 0 1"/>
+      <CustomParameter name="colorMat2" value="0.485 0.7231 0 0"/>
+      <CustomParameter name="colorMat3" value="0.107 0.0953 0.095 1"/>
+      <CustomParameter name="colorMat4" value="0.2 0.18 0.15 10"/>
+      <CustomParameter name="colorMat5" value="0.635 0.565 0.4734 1"/>
+      <CustomParameter name="colorMat6" value="0.635 0.565 0.4734 38"/>
+      <CustomParameter name="colorMat7" value="0.13 0.105 0.095 1"/>
+    </Material>
+    <Material name="S600Interior_mat" materialId="62" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="61"/>
+      <Glossmap fileId="62"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.991 0 0 0"/>
+      <CustomParameter name="colorMat1" value="0.947 0.1357 0 1"/>
+      <CustomParameter name="colorMat2" value="0.485 0.7231 0 0"/>
+      <CustomParameter name="colorMat3" value="0.107 0.0953 0.095 1"/>
+      <CustomParameter name="colorMat4" value="0.2 0.18 0.15 10"/>
+      <CustomParameter name="colorMat5" value="0.635 0.565 0.4734 1"/>
+      <CustomParameter name="colorMat6" value="0.635 0.565 0.4734 38"/>
+      <CustomParameter name="colorMat7" value="0.13 0.105 0.095 1"/>
+    </Material>
+    <Material name="S790Interior_mat" materialId="63" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="82"/>
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.13 0.105 0.095 1"/>
+      <CustomParameter name="colorMat1" value="0.31 0.28 0.235 12"/>
+      <CustomParameter name="colorMat2" value="0.31 0.28 0.235 1"/>
+      <CustomParameter name="colorMat3" value="0.635 0.565 0.473 38"/>
+      <CustomParameter name="colorMat4" value="0.635 0.565 0.473 1"/>
+      <CustomParameter name="colorMat5" value="0.6307 0.0823 0.082 0"/>
+      <CustomParameter name="colorMat6" value="0.9822 0.2086 0 1"/>
+      <CustomParameter name="colorMat7" value="1 0.7231 0 1"/>
+    </Material>
+    <Material name="starfire_mat" materialId="64" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="72"/>
+      <Glossmap fileId="73"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="1 0.7231 0 0"/>
+      <CustomParameter name="colorMat1" value="0.0395 0.2015 0.0242 0"/>
+      <CustomParameter name="colorMat2" value="0.9 0.9 0.9 0"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+    <Material name="starfireDecals_mat" materialId="65" customShaderId="2" customShaderVariation="Decal">
+      <Texture fileId="74"/>
+      <Normalmap fileId="43"/>
+      <Glossmap fileId="73"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="66">
+      <Texture fileId="47"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="67">
+      <Texture fileId="48"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="68">
+      <Texture fileId="49"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="69">
+      <Texture fileId="30"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="70">
+      <Texture fileId="52"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="71">
+      <Texture fileId="53"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="72">
+      <Texture fileId="22"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="73">
+      <Texture fileId="86"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="74">
+      <Texture fileId="87"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="75">
+      <Texture fileId="88"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="76">
+      <Texture fileId="34"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="77">
+      <Texture fileId="33"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="78">
+      <Texture fileId="83"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="79">
+      <Texture fileId="85"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="80">
+      <Texture fileId="67"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="81">
+      <Texture fileId="68"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="82">
+      <Texture fileId="66"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="83" customShaderId="2">
+      <Texture fileId="84"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="84">
+      <Texture fileId="32"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="85">
+      <Texture fileId="31"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="86" diffuseColor="0.0392157 0.203922 0.0156863 1" customShaderId="2">
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="87" diffuseColor="0.0392157 0.203922 0.0156863 1" customShaderId="2">
+      <Glossmap fileId="15"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="windows" materialId="88" alphaBlending="true" customShaderId="2" customShaderVariation="Window">
+      <Texture fileId="54"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="windows" materialId="89" alphaBlending="true" customShaderId="2" customShaderVariation="Window">
+      <Texture fileId="54"/>
+      <Glossmap fileId="26"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+    </Material>
+    <Material name="workingLightSquare_01_mat" materialId="90" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="2" customShaderVariation="colorMask">
+      <Normalmap fileId="24"/>
+      <Glossmap fileId="25"/>
+      <CustomParameter name="RDT" value="0 0 0 0"/>
+      <CustomParameter name="dirtColor" value="0.2 0.14 0.08 0"/>
+      <CustomParameter name="colorMat0" value="0.8 0.55 0.05 0"/>
+      <CustomParameter name="colorMat1" value="1 0.25 0 2"/>
+      <CustomParameter name="colorMat2" value="0.1 1 0.1 1"/>
+      <CustomParameter name="colorMat3" value="0.1 0.1 1 1"/>
+      <CustomParameter name="colorMat4" value="1 1 0.1 1"/>
+      <CustomParameter name="colorMat5" value="0.05 0.05 0.05 1"/>
+      <CustomParameter name="colorMat6" value="1 0.1 1 1"/>
+      <CustomParameter name="colorMat7" value="0.1 1 1 1"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="3520.i3d.shapes">
+  </Shapes>
+
+
+  <Dynamics>
+  </Dynamics>
+
+  <Scene>
+    <Shape shapeId="1" name="John_Deere_CH" dynamic="true" compound="true" collisionMask="71311490" density="0.393" clipDistance="300" nodeId="309" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true">
+      <TransformGroup name="wheels" translation="0 0 -0.834337" clipDistance="300" nodeId="310">
+        <TransformGroup name="wheelFrontLeft" translation="1.16001 0.43901 2.59673" clipDistance="300" nodeId="311">
+          <TransformGroup name="leftTrackLinkNodeRef" translation="-0.000564536 0 0" nodeId="312"/>
+        </TransformGroup>
+        <TransformGroup name="wheelFrontRight" translation="-1.16 0.43901 2.59673" clipDistance="300" nodeId="313">
+          <TransformGroup name="rightTrackLinkNodeRef" translation="0.000555266 0 0" nodeId="314"/>
+        </TransformGroup>
+        <TransformGroup name="wheelBackLeft" translation="1.16 0.495431 -0.372724" clipDistance="300" nodeId="315"/>
+        <TransformGroup name="wheelBackRight" translation="-1.16 0.495431 -0.372724" clipDistance="300" nodeId="316"/>
+        <TransformGroup name="leftTrackLinkNode" translation="1.15944 0.487021 -0.420959" nodeId="317">
+          <TransformGroup name="hydraulicTrackLeft01" translation="-0.349445 -0.236021 3.21596" rotation="-79.624 -1.496 -1.1" clipDistance="300" nodeId="318">
+            <TransformGroup name="hydraulicTrackLeft01Punch" translation="-0.00208016 -4.27888e-05 1.2051" clipDistance="300" nodeId="319">
+              <TransformGroup name="hydraulicTrackLeft02Ref" translation="0.00513037 0.0918046 -0.0568657" rotation="2.48552 0.181772 -1.22584" nodeId="320"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="hydraulicTrackLeft02" translation="-0.349445 -0.0620211 3.10996" rotation="-77.122 -2.669 -1.5" clipDistance="300" nodeId="321">
+            <TransformGroup name="hydraulicTrackLeft02Punch" translation="0.00692947 -0.000266898 0.997161" clipDistance="300" nodeId="322"/>
+          </TransformGroup>
+          <Shape shapeId="2" name="colPart" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="323" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="rightTrackLinkNode" translation="-1.15944 0.487021 -0.420959" nodeId="324">
+          <TransformGroup name="hydraulicTrackRight01" translation="0.349445 -0.236021 3.21596" rotation="-79.624 1.496 1.1" clipDistance="300" nodeId="325">
+            <TransformGroup name="hydraulicTrackRight01Punch" translation="2.84217e-16 -1.42109e-15 1.20511" clipDistance="300" nodeId="326">
+              <TransformGroup name="hydraulicTrackRight02Ref" translation="-0.00624161 0.0944662 -0.0567869" rotation="2.49643 -0.600813 1.15623" nodeId="327"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="hydraulicTrackRight02" translation="0.349445 -0.0620211 3.10996" rotation="-77.0934 2.52489 1.9" clipDistance="300" nodeId="328">
+            <TransformGroup name="hydraulicTrackRight02Punch" translation="-0.0027257 0.00268234 0.997178" clipDistance="300" nodeId="329"/>
+          </TransformGroup>
+          <Shape shapeId="2" name="colPart" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="330" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="hydraulicTrackLeft01Ref" translation="0.825011 1.43632 3.01196" rotation="-79.624 -1.496 -1.1" nodeId="331"/>
+        <TransformGroup name="hydraulicTrackRight01Ref" translation="-0.827091 1.43629 3.01197" rotation="-79.624 1.496 1.1" nodeId="332"/>
+      </TransformGroup>
+      <TransformGroup name="cameras" translation="0 0 -1.051" clipDistance="300" nodeId="333">
+        <TransformGroup name="outdoorCameraTarget" translation="9.15079e-31 1.54274 0.639911" rotation="-30 180 0" clipDistance="300" nodeId="334">
+          <Camera name="outdoorCamera" translation="0 0.21 15" rotation="0.0160758 -1.78621 -1.03166" nodeId="335" fov="60" nearClip="0.3" farClip="5000" orthographicHeight="1"/>
+        </TransformGroup>
+        <TransformGroup name="transform" translation="0 0 1.051" nodeId="336"/>
+        <TransformGroup name="cameraRaycastNode1" translation="0 2.82852 4.74268" clipDistance="300" nodeId="337"/>
+        <TransformGroup name="cameraRaycastNode2" translation="0 4.39581 1.40842" clipDistance="300" nodeId="338"/>
+        <TransformGroup name="cameraRaycastNode3" translation="0 3.96867 -2.56069" clipDistance="300" nodeId="339"/>
+        <Shape shapeId="3" name="shadowFocusBox" translation="0 2.48602 2.65972" visibility="false" clipDistance="150" nodeId="340" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+      </TransformGroup>
+      <TransformGroup name="lights" translation="0 0 -1.05092" clipDistance="300" nodeId="341">
+        <TransformGroup name="sharedLights" translation="0 0 1.05092" nodeId="342">
+          <TransformGroup name="rear2ChamberLight_05_left" translation="0.488 0.73754 -1.60147" rotation="-90 0 0" scale="1.2 1.2 1.2" static="true" nodeId="343"/>
+          <TransformGroup name="rear2ChamberLight_05_right" translation="-0.488 0.73754 -1.60147" rotation="-90 0 0" scale="1.2 1.2 1.2" static="true" nodeId="344"/>
+          <TransformGroup name="workingLightSquare_01_3" translation="-0.82607 3.58346 0.929413" rotation="180 30.5 0" nodeId="345"/>
+          <TransformGroup name="workingLightSquare_01_4" translation="0.826 3.58346 0.929413" rotation="180 -30.5 0" nodeId="346"/>
+          <TransformGroup name="sideMarker_04White_1" translation="0.848686 3.48763 1.09257" rotation="-100.229 -90 0" scale="1.15 1.15 1.15" static="true" nodeId="347"/>
+          <TransformGroup name="sideMarker_04White_2" translation="-0.847453 3.48763 1.09257" rotation="-100.229 90 0" scale="1.15 1.15 1.15" static="true" nodeId="348"/>
+        </TransformGroup>
+        <TransformGroup name="staticLights" translation="0 0.0213839 -0.0452277" nodeId="349">
+          <Shape shapeId="4" name="Luz" translation="0.980852 3.14388 1.15289" rotation="180 65.5155 180" clipDistance="300" nodeId="350" materialIds="10" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          <Shape shapeId="4" name="Luz" translation="-1.30145 3.12729 1.19687" rotation="180 -65.515 180" clipDistance="300" nodeId="351" materialIds="10" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          <Shape shapeId="5" name="Luz traz E" translation="-0.829338 1.26887 -0.175229" rotation="-90 -0 0" scale="1 0.1 1" clipDistance="75" nodeId="352" materialIds="55" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="6" name="defaultLightStatic" translation="-4.29153e-08 0.0375 0" clipDistance="35" nodeId="353" materialIds="11" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="7" name="brakeLightStatic" translation="-4.29153e-08 0.0375 0" clipDistance="35" nodeId="354" materialIds="11" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="8" name="turnLightStatic" translation="-4.29153e-08 0.0375 0" clipDistance="35" nodeId="355" materialIds="11" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="9" name="decal" translation="-5.48363e-08 0.0755757 -8.13007e-07" clipDistance="30" nodeId="356" materialIds="8" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="10" name="innerPartStatic" clipDistance="35" nodeId="357" materialIds="56" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          </Shape>
+          <Shape shapeId="11" name="Luz traz D" translation="0.855662 1.26887 -0.175229" rotation="-90 -0 0" scale="1 0.1 1" clipDistance="75" nodeId="358" materialIds="55" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="12" name="defaultLightStatic" translation="4.29153e-08 0.0375 0" clipDistance="35" nodeId="359" materialIds="11" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="13" name="brakeLightStatic" translation="4.29153e-08 0.0375 0" clipDistance="35" nodeId="360" materialIds="11" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="14" name="turnLightStatic" translation="4.29153e-08 0.0375 0" clipDistance="35" nodeId="361" materialIds="11" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="15" name="decal" translation="5.48363e-08 0.0755757 -8.13007e-07" clipDistance="30" nodeId="362" materialIds="8" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="16" name="innerPartStatic" clipDistance="35" nodeId="363" materialIds="56" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="defaultLights" nodeId="364">
+          <Light name="highBeamHigh" translation="0 3.57193 3.78543" rotation="170 5 180" clipDistance="75" nodeId="365" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="35" coneAngle="50" dropOff="2.5">
+            <Light name="highBeamHigh1" rotation="0 10 0" clipDistance="75" nodeId="366" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="35" coneAngle="50" dropOff="2.5"/>
+          </Light>
+          <Light name="frontLightHighLeft" translation="0.32231 3.51137 3.7336" rotation="165.02 -7.46222 -175.874" clipDistance="75" nodeId="367" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="70" dropOff="3">
+            <Light name="frontLightHighRight" translation="0.627134 0.0228419 0.0911451" rotation="0 -16 0" clipDistance="75" nodeId="368" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="70" dropOff="3"/>
+          </Light>
+          <Light name="frontLightLow" translation="2.68213e-31 3.53118 3.8419" rotation="165 0 -180" clipDistance="75" nodeId="369" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="20" coneAngle="80" dropOff="3"/>
+          <Light name="highBeamLow" translation="-1.97215e-31 3.57499 3.84258" rotation="170 -8.82781e-32 180" clipDistance="75" nodeId="370" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="30" coneAngle="70" dropOff="2"/>
+        </TransformGroup>
+        <TransformGroup name="workLights" nodeId="371">
+          <Light name="workLightFrontLow" translation="0 3.56187 3.80034" rotation="160 0 180" clipDistance="75" nodeId="372" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="20" coneAngle="130" dropOff="2"/>
+          <Light name="workLightBackLow" translation="0 3.77952 2.06583" rotation="-20 0 0" clipDistance="75" nodeId="373" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="20" coneAngle="130" dropOff="2"/>
+          <Light name="workLightFrontHighLeft" translation="0.513376 3.48753 3.73413" rotation="165.178 -23.5133 -167.513" clipDistance="75" nodeId="374" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="90" dropOff="2">
+            <Light name="workLightFrontHighRight" translation="0.931876 0.113853 0.44953" rotation="0 -50 0" clipDistance="75" nodeId="375" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="90" dropOff="2"/>
+          </Light>
+          <Light name="workLightBackHighLeft" translation="0.983386 3.23161 1.13249" rotation="-15 -30 -9.18147e-16" clipDistance="75" nodeId="376" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="90" dropOff="2">
+            <Light name="workLightBackHighRight" translation="-1.49071 -0.222549 0.831874" rotation="13.1868 56.774 24.1461" clipDistance="75" nodeId="377" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="90" dropOff="3"/>
+          </Light>
+        </TransformGroup>
+        <TransformGroup name="backLights" nodeId="378">
+          <Light name="backLightHighLeft" translation="0.693506 0.627146 -1.19771" rotation="-14.8827 -18.7499 10.1188" clipDistance="75" nodeId="379" type="spot" color="0.5 0 0" emitDiffuse="true" emitSpecular="true" decayRate="1" range="2.5" coneAngle="170" dropOff="2">
+            <Light name="backLightHighRight" translation="-0.926972 0.0880248 0.348979" rotation="0 40 0" clipDistance="75" nodeId="380" type="spot" color="0.5 0 0" emitDiffuse="true" emitSpecular="true" decayRate="1" range="2.5" coneAngle="170" dropOff="2"/>
+          </Light>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="exitPoint" translation="1.86296 0.281141 1.37125" clipDistance="300" nodeId="381"/>
+      <TransformGroup name="ai" translation="0 0 -1.05092" clipDistance="300" nodeId="382">
+        <Shape shapeId="17" name="aiTrafficCollisionTrigger" translation="0 1.5066 4.48244" visibility="false" kinematic="true" compound="true" trigger="true" collisionMask="1056768" nodeId="383" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        <TransformGroup name="areaMarkers" translation="0 0 1.05092" nodeId="384">
+          <TransformGroup name="areaMarkerStart" translation="1.3 0 3.98538" nodeId="385"/>
+          <TransformGroup name="areaMarkerWidth" translation="-1.3 0 3.98538" nodeId="386"/>
+          <TransformGroup name="areaMarkerHeight" translation="2.84217e-16 0 2.94895" nodeId="387"/>
+        </TransformGroup>
+        <TransformGroup name="sizeMarkers" translation="0 0 1.05092" nodeId="388">
+          <TransformGroup name="sizeMarkerStart" translation="1.6 0 5.9" nodeId="389"/>
+          <TransformGroup name="sizeMarkerWidth" translation="-1.6 0 5.9" nodeId="390"/>
+          <TransformGroup name="sizeMarkerHeight" translation="0 0 -7.73635" nodeId="391"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="movingParts" translation="0 0 -1.051" clipDistance="300" nodeId="392">
+        <TransformGroup name="feeder" translation="0.062 0 0" clipDistance="300" nodeId="393">
+          <TransformGroup name="feederLeftMountLower" translation="0.775 0.95 4.06" scale="1 1.1 1" clipDistance="300" nodeId="394">
+            <TransformGroup name="feederLeft" translation="-0.03 0 0.6" clipDistance="300" nodeId="395">
+              <TransformGroup name="Opcionais" translation="-0.8255 0.793438 0.025588" scale="1 0.909091 1" nodeId="396">
+                <Shape shapeId="18" name="Pirulito secundario" nodeId="397" materialIds="26" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="19" name="Ponta" nodeId="398" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                  <TransformGroup name="Pirulito" translation="1.22916 -1.27974 0.61538" rotation="57.4854 -8.0673 -14.2493" scale="0.802831 0.87899 1.26128" clipDistance="300" nodeId="399">
+                    <Shape shapeId="20" name="Pirulito" nodeId="400" materialIds="25" castsShadows="true" receiveShadows="true"/>
+                    <Shape shapeId="21" name="Pirulitos secundarios.002" nodeId="401" materialIds="35" castsShadows="true" receiveShadows="true"/>
+                  </TransformGroup>
+                </Shape>
+              </TransformGroup>
+              <TransformGroup name="Divisor de linha" translation="-0.8929 0.832465 0.0683475" rotation="0 0 -1.98785e-16" scale="1.15 0.909091 1" nodeId="402">
+                <Shape shapeId="22" name="Divisor" translation="0.0405 -1.60344 -0.630919" scale="1.15 1 0.95" nodeId="403" materialIds="26" castsShadows="true" receiveShadows="true"/>
+              </TransformGroup>
+              <TransformGroup name="Animacoes" translation="-0.769 0.832465 0.0683475" rotation="0 0 -1.98785e-16" scale="1.0005 0.909091 1" nodeId="404">
+                <TransformGroup name="Pirulito" translation="0.85 0.0299329 -0.411469" rotation="134.5 -0 -4.50399e-06" nodeId="405">
+                  <Shape shapeId="23" name="Pirulito" scale="1.1 1 1.1" nodeId="406" materialIds="45" receiveShadows="true"/>
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="Colisoes" translation="-0.8255 0.793438 0.025588" scale="1 0.909091 1" nodeId="407">
+                <Shape shapeId="24" name="colPartFeederLeft0" translation="0.125 -1.765 -3.49677" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="408" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="25" name="colPartFeederLeft1" translation="0.001 -2.91356 -2.45362" rotation="-20.093 -0 0" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="409" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="26" name="colPartFeederLeft2" translation="0.00283003 -1.87 -2.63718" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="410" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+              </TransformGroup>
+              <TransformGroup name="Bone.001" translation="0.15238 0.94909 -0.430537" rotation="-2.75493e-06 4.78527e-21 0" scale="1 0.909091 1" nodeId="411"/>
+              <TransformGroup name="Bone.001" translation="0.0609325 0.94909 -0.430537" rotation="-2.75493e-06 4.78527e-21 0" scale="1 0.909091 1" nodeId="412"/>
+              <TransformGroup name="Bone.001" translation="0.80421 0.975609 -0.194255" rotation="-2.75493e-06 4.78527e-21 0" scale="1 0.909091 1" nodeId="413"/>
+              <TransformGroup name="Bone.001" translation="0.879428 0.975835 -0.194255" rotation="-2.75493e-06 4.78527e-21 0" scale="1 0.909091 1" nodeId="414"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="feederRightMountLower" translation="-0.75 0.95 4.06" scale="1 1.1 1" clipDistance="300" nodeId="415">
+            <TransformGroup name="feederRight" translation="-0.03 0 0.6" scale="1 1.05 1.05" clipDistance="300" nodeId="416">
+              <TransformGroup name="Opcionais" translation="0.718 -0.822511 -3.38" rotation="0 -0 2.05169e-23" scale="1 0.865801 0.952381" nodeId="417">
+                <Shape shapeId="27" name="Pirulito secundario" translation="0 0 -2.38419e-07" nodeId="418" materialIds="35" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="28" name="Ponta" nodeId="419" materialIds="35" castsShadows="true" receiveShadows="true"/>
+                  <TransformGroup name="Pirulito" translation="-1.211 0.544039 4.18997" rotation="57.3567 7.46574 13.2994" scale="0.802831 0.87899 1.26128" clipDistance="300" nodeId="420">
+                    <Shape shapeId="20" name="Pirulito" nodeId="421" materialIds="25" castsShadows="true" receiveShadows="true"/>
+                    <Shape shapeId="21" name="Pirulitos secundarios.002" nodeId="422" materialIds="35" castsShadows="true" receiveShadows="true"/>
+                  </TransformGroup>
+                </Shape>
+              </TransformGroup>
+              <TransformGroup name="Animacoes" translation="-1.02922 0.793751 0.065" rotation="0 -0 -1.89319e-16" scale="1.0005 0.865801 0.952381" nodeId="423">
+                <TransformGroup name="Pirulito" translation="0.85 0.0299329 -0.411" rotation="134.5 -0 0" nodeId="424">
+                  <Shape shapeId="23" name="Pirulito" scale="1.1 1 1.1" nodeId="425" materialIds="45" receiveShadows="true"/>
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="Divisor de linha" translation="0.835149 0.773333 0.0142486" rotation="0 -1.96248e-23 -1.89319e-16" scale="1.15 0.865801 0.952381" nodeId="426">
+                <Shape shapeId="29" name="Divisor" translation="-0.0700002 -1.584 -0.572437" scale="1 1 0.95" nodeId="427" materialIds="26" castsShadows="true" receiveShadows="true"/>
+              </TransformGroup>
+              <TransformGroup name="Colisoes" translation="0.726117 0.750754 0.0428569" scale="1 0.865801 0.952381" nodeId="428">
+                <Shape shapeId="30" name="colPartFeederRight0" translation="-0.125 -1.765 -3.49677" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="429" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="31" name="colPartFeederRight1" translation="0.001 -2.91356 -2.45362" rotation="-20.093 0 0" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="430" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="32" name="colPartFeederRight2" translation="-0.003 -1.87 -2.63718" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="431" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+              </TransformGroup>
+              <TransformGroup name="Bone.001" translation="-0.941148 0.941972 -0.301562" rotation="-2.75493e-06 4.5574e-21 0" scale="1 0.865801 0.952381" nodeId="432"/>
+              <TransformGroup name="Bone.001" translation="-1.02997 0.941972 -0.301562" rotation="-2.75493e-06 4.5574e-21 0" scale="1 0.865801 0.952381" nodeId="433"/>
+              <TransformGroup name="Bone.001" translation="-0.129764 0.901376 -0.397948" rotation="-2.75493e-06 4.5574e-21 0" scale="1 0.865801 0.952381" nodeId="434"/>
+              <TransformGroup name="Bone.001" translation="-0.251317 0.901376 -0.397948" rotation="-2.75493e-06 4.5574e-21 0" scale="1 0.865801 0.952381" nodeId="435"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="Animacoes" translation="-0.062 0 1.051" nodeId="436">
+            <Shape shapeId="33" name="Suporte" translation="0 1.3319 2.808" rotation="-21.4989 -0 0" nodeId="437" materialIds="35" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="34" name="Rolo 3520" translation="0 -0.444198 -0.178726" nodeId="438" materialIds="35" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="35" name="Rolo 3522" translation="0 -0.444198 -0.178726" visibility="false" nodeId="439" materialIds="35" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="36" name="Faquinhas" translation="0.475 0.22759 2.486" scale="1 1.1 1" nodeId="440" materialIds="25" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="36" name="Faquinhas" translation="-0.475 0.22759 2.48592" scale="1 1.1 1" nodeId="441" materialIds="25" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+          <TransformGroup name="Mangueiras" translation="-0.062 0 1.051" nodeId="442">
+            <Shape shapeId="37" name="Mangueiras" translation="0.975 1.99 2.13839" rotation="90 90 0" nodeId="443" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="411 444">
+              <TransformGroup name="Bone" translation="-0.398973 0.204175 0.672056" rotation="-90 2.50448e-06 90" nodeId="444"/>
+            </Shape>
+            <Shape shapeId="37" name="Mangueiras" translation="0.883552 1.99 2.13839" rotation="90 90 0" nodeId="445" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="412 446">
+              <TransformGroup name="Bone" translation="-0.398973 0.204175 0.672056" rotation="-90 2.50448e-06 90" nodeId="446"/>
+            </Shape>
+            <Shape shapeId="38" name="Mangueiras" translation="1.57978 2.059 2.34796" rotation="90 90 0" nodeId="447" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="413 448">
+              <TransformGroup name="Bone" translation="-0.178246 -0.545534 0.879" rotation="-90 2.50448e-06 90" nodeId="448"/>
+            </Shape>
+            <Shape shapeId="38" name="Mangueiras" translation="1.655 2.05925 2.34796" rotation="90 90 0" nodeId="449" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="414 450">
+              <TransformGroup name="Bone" translation="-0.178246 -0.545534 0.879" rotation="-90 2.50448e-06 90" nodeId="450"/>
+            </Shape>
+            <Shape shapeId="39" name="Mangueiras" translation="-1.75542 2.05925 2.22804" rotation="90 90 0" nodeId="451" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="432 452">
+              <TransformGroup name="Bone" translation="-0.178246 0.67301 0.879" rotation="-90 2.50448e-06 90" nodeId="452"/>
+            </Shape>
+            <Shape shapeId="39" name="Mangueiras" translation="-1.84424 2.05925 2.22804" rotation="90 90 0" nodeId="453" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="433 454">
+              <TransformGroup name="Bone" translation="-0.178246 0.67301 0.879" rotation="-90 2.50448e-06 90" nodeId="454"/>
+            </Shape>
+            <Shape shapeId="40" name="Mangueiras" translation="-1.21085 1.99 2.13839" rotation="90 90 0" nodeId="455" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="434 456">
+              <TransformGroup name="Bone" translation="-0.397738 0.207395 0.673066" rotation="-90 2.50448e-06 90" nodeId="456"/>
+            </Shape>
+            <Shape shapeId="40" name="Mangueiras" translation="-1.3324 1.99 2.13839" rotation="90 90 0" nodeId="457" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="435 458">
+              <TransformGroup name="Bone" translation="-0.397738 0.207395 0.673066" rotation="-90 2.50448e-06 90" nodeId="458"/>
+            </Shape>
+          </TransformGroup>
+          <Shape shapeId="41" name="Lado D" translation="-0.062 0 1.051" nodeId="459" materialIds="35" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="42" name="Picao" translation="-0.893148 1.15705 2.88872" rotation="28.5935 -0.000544104 -6.06643e-21" scale="0.7 0.7 0.7" nodeId="460" materialIds="26" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="43" name="Prata picao" nodeId="461" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </Shape>
+          <Shape shapeId="44" name="Lado E" translation="-0.062 0 1.051" nodeId="462" materialIds="35" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="42" name="Picao" translation="0.882888 1.15705 2.88872" rotation="28.5935 -0.000544104 -6.06643e-21" scale="0.7 0.7 0.7" nodeId="463" materialIds="26" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="43" name="Prata picao" nodeId="464" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </Shape>
+          <TransformGroup name="Colisoes" translation="-0.062 0 1.051" nodeId="465">
+            <Shape shapeId="45" name="colPartFeederBase" translation="0.062 1.15218 2.41437" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="466" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="cutterArm" translation="0.001 2.36667 4.93795" clipDistance="300" nodeId="467">
+          <TransformGroup name="cutterArmLower" translation="0 -0.675613 -1.36289" rotation="-29.8496 -0.0122095 0" clipDistance="300" nodeId="468">
+            <TransformGroup name="cutter" translation="0 6.09646e-14 2.75537" rotation="-59.402 -0.00754511 -0.117176" clipDistance="300" nodeId="469">
+              <TransformGroup name="cutterArmUpper" translation="0 -3.98788e-09 0.301243" rotation="120.582 0.0968607 -179.922" clipDistance="300" nodeId="470">
+                <Shape shapeId="46" name="cutterArmUpper_decal" translation="-0.002 -0.0116637 2.36568" visibility="false" clipDistance="30" nodeId="471" materialIds="7" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                <TransformGroup name="cutterArmUpperBone" translation="0 3.07109 3.52671" rotation="29.8334 180 0" nodeId="472"/>
+                <Shape shapeId="47" name="Suporte.001" nodeId="473" materialIds="26" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="48" name="Guia" nodeId="474" materialIds="23" castsShadows="true" receiveShadows="true"/>
+                  <Shape shapeId="49" name="Mangueira" translation="0.00651667 -0.40418 -0.515234" rotation="-89.9994 -60.1665 89.9993" visibility="false" nodeId="475" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="542 476">
+                    <TransformGroup name="Bone" translation="0.994267 -0.0715017 0.0347531" rotation="-8.53774e-06 -90 0" nodeId="476"/>
+                  </Shape>
+                  <Shape shapeId="50" name="Mangueira" translation="-0.013004 -0.40418 -0.515234" rotation="-89.9994 -60.1665 89.9993" visibility="false" nodeId="477" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="541 478">
+                    <TransformGroup name="Bone" translation="0.994267 -0.0715015 -0.0330108" rotation="-1.70755e-06 -90 0" nodeId="478"/>
+                  </Shape>
+                  <Shape shapeId="51" name="Mangueira" translation="0.0229961 -0.462132 -0.469121" rotation="-89.9994 -60.1664 89.9993" nodeId="479" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="529 480">
+                    <TransformGroup name="Bone.001" translation="0.427 0.192407 -0.252147" rotation="-4.95189e-05 -90 0" nodeId="480"/>
+                  </Shape>
+                  <Shape shapeId="52" name="Mangueira" translation="-0.00227622 -0.462132 -0.469121" rotation="-89.9994 -60.1664 89.9993" nodeId="481" materialIds="22" castsShadows="true" receiveShadows="true" skinBindNodeIds="533 482">
+                    <TransformGroup name="Bone" translation="1.00208 -0.00368631 0.0241671" rotation="-2.50448e-06 -90 0" nodeId="482"/>
+                  </Shape>
+                </Shape>
+              </TransformGroup>
+              <TransformGroup name="cutterArmRotatingParts" translation="0.00147379 -0.777231 0.0581998" rotation="89.252 -0.0968607 0.0783469" clipDistance="300" nodeId="483">
+                <TransformGroup name="cutterLeftRoot" translation="0.6 0.109301 0.0436355" rotation="-11.7013 -6.54199 90" scale="0.9 0.9 0.9" nodeId="484">
+                  <TransformGroup name="cutterLeft" translation="0 -5.68434e-16 -1.13687e-15" rotation="0 -7.95139e-16 -3.97569e-16" clipDistance="300" nodeId="485">
+                    <TransformGroup name="Faquinha 3520" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="486">
+                      <Shape shapeId="53" name="Faquinha 3520" nodeId="487" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                    <TransformGroup name="Faquinha 3522" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="488">
+                      <Shape shapeId="54" name="Faquinha 3522" nodeId="489" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                    <TransformGroup name="Faquinha 3520" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="490">
+                      <Shape shapeId="55" name="Faquinha 3520" visibility="false" nodeId="491" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                    <TransformGroup name="Faquinha 3522" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="492">
+                      <Shape shapeId="56" name="Faquinha 3522" visibility="false" nodeId="493" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="cutterRightRoot" translation="-0.6 0.109301 0.0436355" rotation="-168.299 -6.54199 90" scale="0.9 0.9 0.9" nodeId="494">
+                  <TransformGroup name="cutterRight" translation="-5.68434e-16 2.84217e-16 -5.68434e-16" rotation="0 1.59028e-15 0" clipDistance="300" nodeId="495">
+                    <TransformGroup name="Faquinha 3520" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="496">
+                      <Shape shapeId="53" name="Faquinha 3520" nodeId="497" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                    <TransformGroup name="Faquinha 3522" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="498">
+                      <Shape shapeId="54" name="Faquinha 3522" nodeId="499" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                    <TransformGroup name="Faquinha 3520" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="500">
+                      <Shape shapeId="55" name="Faquinha 3520" visibility="false" nodeId="501" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                    <TransformGroup name="Faquinha 3522" rotation="0 -4.26887e-07 -2.13443e-07" clipDistance="300" nodeId="502">
+                      <Shape shapeId="56" name="Faquinha 3522" visibility="false" nodeId="503" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                    </TransformGroup>
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="cutterArmBladeRoot" translation="-7.81631e-05 -0.052 -0.118057" rotation="-179.987 -6.54199 89.9993" nodeId="504">
+                  <TransformGroup name="cutterArmBlade" translation="5.68434e-16 0 0" rotation="0 -7.95139e-16 0" clipDistance="300" nodeId="505">
+                    <Shape shapeId="57" name="cutterArmBladeDecal" translation="-0.00568451 0 0.000208148" rotation="173.458 0.0128964 89.9993" visibility="false" clipDistance="30" nodeId="506" materialIds="7" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="prepareFruitEffect" translation="-0.000509377 -3.21686 -5.56358" nodeId="507">
+                  <Shape shapeId="58" name="emitterFruitLeft" translation="-4.60176e-18 3.26452 5.5882" rotation="6.542 0 0" clipDistance="100" nodeId="508" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                  <Shape shapeId="59" name="emitterFruitRight" translation="-4.60176e-18 3.26452 5.5882" rotation="6.542 0 0" clipDistance="100" nodeId="509" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="fruitPreparerWorkArea" translation="-1.11022e-18 -0.423 -5.68434e-16" rotation="5.95798 0 0" clipDistance="300" nodeId="510">
+                <TransformGroup name="fruitPreparerWorkAreaStart" translation="1.32 -0.929733 -5.68434e-16" clipDistance="300" nodeId="511"/>
+                <TransformGroup name="fruitPreparerWorkAreaWidth" translation="-1.32 -0.929733 -5.68434e-16" clipDistance="300" nodeId="512"/>
+                <TransformGroup name="fruitPreparerWorkAreaHeight" translation="1.32 0 0" clipDistance="300" nodeId="513"/>
+                <TransformGroup name="fruitPreparerGroundReferenceNode" translation="0.00646012 -0.687156 -3.13566" rotation="83.2937 -0.0882052 0.0879777" nodeId="514"/>
+                <TransformGroup name="fruitPreparerLeftGroundReferenceNode" translation="0.00646012 -0.687156 -3.13566" rotation="83.2937 -0.0882052 0.0879777" nodeId="515"/>
+                <TransformGroup name="fruitPreparerRightGroundReferenceNode" translation="0.00646012 -0.687156 -3.13566" rotation="83.2937 -0.0882052 0.0879777" nodeId="516"/>
+              </TransformGroup>
+              <TransformGroup name="fruitPreparerTestAreas" nodeId="517">
+                <TransformGroup name="fruitPreparerTestAreaLeft" translation="-8.32667e-19 -0.422503 -5.68434e-16" rotation="5.95798 1.02887e-17 0" clipDistance="300" nodeId="518">
+                  <TransformGroup name="fruitPreparerTestAreaLeftStart" translation="2.35 -0.929733 -1.7053e-15" clipDistance="300" nodeId="519"/>
+                  <TransformGroup name="fruitPreparerTestAreaLeftWidth" translation="2.85 -0.929733 -5.68434e-16" clipDistance="300" nodeId="520"/>
+                  <TransformGroup name="fruitPreparerTestAreaLeftHeight" translation="2.35 5.68434e-16 -1.13687e-15" clipDistance="300" nodeId="521"/>
+                </TransformGroup>
+                <TransformGroup name="fruitPreparerTestAreaRight" translation="-8.32667e-19 -0.422503 -5.68434e-16" rotation="5.95798 1.02887e-17 0" clipDistance="300" nodeId="522">
+                  <TransformGroup name="fruitPreparerTestAreaRightStart" translation="-2.35 -0.929733 -1.7053e-15" clipDistance="300" nodeId="523"/>
+                  <TransformGroup name="fruitPreparerTestAreaRightWidth" translation="-2.85 -0.929733 -5.68434e-16" clipDistance="300" nodeId="524"/>
+                  <TransformGroup name="fruitPreparerTestAreaRightHeight" translation="-2.35 5.68434e-16 -1.13687e-15" clipDistance="300" nodeId="525"/>
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="workingLightFrontArm_vis" translation="-0.00195504 -0.0184368 -0.231606" rotation="89.2517 -0.0968607 0.0783469" clipDistance="300" nodeId="526"/>
+              <TransformGroup name="cutter_vis" translation="0.001 -0.403045 0.160656" rotation="89.252 -0.0968607 0.0783469" scale="0.860777 1 1" clipDistance="300" nodeId="527">
+                <TransformGroup name="cutter_visBone" translation="0 3.69394 5.0139" nodeId="528">
+                  <TransformGroup name="Bone" translation="-0.530809 -3.3271 -4.63073" rotation="-0.000411515 -8.29226e-06 -9.5565e-07" nodeId="529"/>
+                </TransformGroup>
+                <Shape shapeId="60" name="Despontador" translation="0 0.0147758 4.76837e-07" rotation="0 2.01145e-08 0" scale="1 1.09539 1" nodeId="530" materialIds="27" castsShadows="true" receiveShadows="true"/>
+                <TransformGroup name="Bone.001" translation="0.264128 0.164374 -0.198298" rotation="-0.000462742 6.12173e-08 -3.46846e-07" nodeId="531"/>
+                <TransformGroup name="Bone.001" translation="-0.270197 0.160267 -0.195158" rotation="-0.000460984 -2.84969e-06 1.10059e-06" nodeId="532"/>
+                <TransformGroup name="Bone.001" translation="0.281891 0.161622 -0.195297" rotation="-0.000461034 6.1061e-08 -3.46859e-07" nodeId="533"/>
+              </TransformGroup>
+              <Shape shapeId="61" name="Triturador" translation="0.000579889 -0.249 -0.432078" rotation="90.098 8.58341 -89.907" scale="0.8 0.7 0.8" visibility="false" nodeId="534" materialIds="35" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="62" name="Faquinha 1" translation="0.49 0.26463 -0.004" scale="1 1 1.1" nodeId="535" materialIds="35" castsShadows="true" receiveShadows="true"/>
+                <Shape shapeId="63" name="Faquinha 2" translation="0.933359 0.162419 -0.873" nodeId="536" materialIds="35" castsShadows="true" receiveShadows="true"/>
+                <Shape shapeId="63" name="Faquinha 3" translation="0.933 0.162419 0.873" nodeId="537" materialIds="35" castsShadows="true" receiveShadows="true"/>
+                <TransformGroup name="prepareFruitEffect" translation="-5.29336 -4.89154 -0.000613117" rotation="-10.5624 90 0" scale="1.25 1.42416 1.25502" nodeId="538">
+                  <Shape shapeId="58" name="emitterFruitLeft" translation="-4.60176e-18 2.78 5.53256" rotation="6.542 0 0" clipDistance="100" nodeId="539" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                  <Shape shapeId="59" name="emitterFruitRight" translation="-4.60176e-18 2.78 5.5882" rotation="6.542 0 0" clipDistance="100" nodeId="540" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                </TransformGroup>
+                <TransformGroup name="Bone.001" translation="0.946822 0.412966 0.854582" rotation="-10.5629 90 0" scale="1.25 1.42416 1.25502" nodeId="541"/>
+                <TransformGroup name="Bone.001" translation="0.943311 0.421087 -0.877249" rotation="-10.5629 90 0" scale="1.25 1.42416 1.25502" nodeId="542"/>
+              </Shape>
+              <Shape shapeId="64" name="cutter_decal" translation="0.00117936 -0.709019 -0.124083" rotation="89.252 -0.0968607 0.0783469" visibility="false" clipDistance="30" nodeId="543" materialIds="7" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+              <Shape shapeId="65" name="colPartCutter" translation="0.000517561 -0.575229 0.159129" rotation="7.51975e-07 -9.92014e-08 7.45295" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="544" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </TransformGroup>
+            <TransformGroup name="hydraulicCutter_ref" translation="0.000236275 -0.15407 1.20683" rotation="-3.05436 0.0101178 0.00580617" nodeId="545"/>
+            <Shape shapeId="66" name="coPartCutterArmLower" translation="-0.000245031 0.0773046 1.47399" rotation="29.8496 0.0105897 0.00607697" visibility="false" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="546" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            <Shape shapeId="67" name="Suporte" translation="0 0 -0.116264" nodeId="547" materialIds="26" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="68" name="plane" nodeId="548" materialIds="72" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+              <Shape shapeId="69" name="plane" nodeId="549" materialIds="72" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+            </Shape>
+          </TransformGroup>
+          <TransformGroup name="hydraulicCutter" translation="2.06674e-06 -1.03 -1.38464" rotation="-36.4741 -0.000544104 -6.06643e-21" clipDistance="300" nodeId="550">
+            <Shape shapeId="70" name="Prata picao" nodeId="551" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="71" name="Picao" nodeId="552" materialIds="26" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+          <TransformGroup name="cutter_ref" translation="0 -0.192492 -0.541388" rotation="-119.991 -0 0" nodeId="553"/>
+          <TransformGroup name="cutterArmUpper_ref" translation="-3.16236e-08 -0.37558 -1.36258" rotation="29.8334 180 0" nodeId="554"/>
+        </TransformGroup>
+        <TransformGroup name="pipeArm" translation="0.000509262 0.808885 -0.863" clipDistance="300" nodeId="555">
+          <Shape shapeId="72" name="trailerTrigger" translation="-0.000509262 0.571632 -4.27934" visibility="false" kinematic="true" compound="true" trigger="true" collisionMask="1073741824" nodeId="556" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <TransformGroup name="pipeRotatingPart" translation="-6.56509e-05 2.18701 0" clipDistance="300" nodeId="557">
+            <Shape shapeId="73" name="Helice" translation="-0.000324417 -0.000429869 0" rotation="0 -4.07111e-13 4.37897e-13" nodeId="558" materialIds="20" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+          </TransformGroup>
+          <TransformGroup name="pipeBaseRot" translation="0 -0.0365452 0.025" clipDistance="300" nodeId="559">
+            <Shape shapeId="74" name="Elevador" nodeId="560" materialIds="27" castsShadows="true" receiveShadows="true">
+              <TransformGroup name="sharedLights" translation="-0.00050926 -0.879991 1.69393" rotation="2.03555e-13 0 0" nodeId="561">
+                <TransformGroup name="workingLightSquare_01_1" translation="0.543 5.44171 -6.67432" rotation="0 120 -90" nodeId="562">
+                  <Shape shapeId="75" name="workingLightSquare_01" clipDistance="75" nodeId="563" materialIds="90" castsShadows="true" receiveShadows="true">
+                    <Shape shapeId="76" name="rotArm" translation="4.2572e-05 0.0150606 -2.28882e-07" clipDistance="75" nodeId="564" materialIds="90" castsShadows="true" receiveShadows="true">
+                      <Shape shapeId="77" name="workLightStatic" translation="-0.000478443 0.0776938 6.59822e-08" clipDistance="35" nodeId="565" materialIds="12" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                      <Shape shapeId="78" name="innerPartStatic" clipDistance="35" nodeId="566" materialIds="54" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                    </Shape>
+                  </Shape>
+                </TransformGroup>
+                <TransformGroup name="workingLightSquare_01_2" translation="-0.543 5.44171 -6.67432" rotation="0 240 90" nodeId="567">
+                  <Shape shapeId="75" name="workingLightSquare_01" clipDistance="75" nodeId="568" materialIds="90" castsShadows="true" receiveShadows="true">
+                    <Shape shapeId="76" name="rotArm" translation="4.2572e-05 0.0150606 -2.28882e-07" clipDistance="75" nodeId="569" materialIds="90" castsShadows="true" receiveShadows="true">
+                      <Shape shapeId="77" name="workLightStatic" translation="-0.000478443 0.0776938 6.59822e-08" clipDistance="35" nodeId="570" materialIds="12" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                      <Shape shapeId="78" name="innerPartStatic" clipDistance="35" nodeId="571" materialIds="54" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                    </Shape>
+                  </Shape>
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="ringMountHydraulicRef" translation="3.10072e-07 2.00587 -2.2867" rotation="2.03555e-13 -0 0" nodeId="572"/>
+              <TransformGroup name="hydraulicPipeArmLeft" translation="0.564735 1.9755 -1.98529" rotation="13.5 5.866 2.55784e-14" clipDistance="300" nodeId="573">
+                <TransformGroup name="hydraulicPipeArmRightPunch" translation="1.77636e-16 -2.41585e-15 0.150839" clipDistance="300" nodeId="574">
+                  <Shape shapeId="79" name="Bgl_tras_do_elevador.002" nodeId="575" materialIds="24" castsShadows="true" receiveShadows="true"/>
+                </TransformGroup>
+                <TransformGroup name="hydraulicPipeArmLeft2Ref" translation="0.0749549 -0.000363992 1.14905" rotation="2.31682 179.335 0.0911355" nodeId="576"/>
+                <TransformGroup name="hydraulicPipeArmLeftBone" translation="0.695 2.74893 -2.49537" rotation="-7.84555 -5.81147 0.799" nodeId="577"/>
+                <Shape shapeId="80" name="Bgl_tras_do_elevador.001" nodeId="578" materialIds="24" castsShadows="true" receiveShadows="true"/>
+              </TransformGroup>
+              <TransformGroup name="hydraulicPipeArmLeft2" translation="0.797155 1.77504 -0.403945" rotation="174.511 -5.19494 -180" clipDistance="300" nodeId="579"/>
+              <TransformGroup name="hydraulicPipeArmRight" translation="-0.565703 1.97557 -1.986" rotation="13.5 -5.86601 0" clipDistance="300" nodeId="580">
+                <TransformGroup name="hydraulicPipeArmRightPunch" translation="1.77636e-16 -2.41585e-15 0.150839" clipDistance="300" nodeId="581">
+                  <Shape shapeId="81" name="Bgl_tras_do_elevador.002" rotation="0 -0 -1.06722e-07" nodeId="582" materialIds="24" castsShadows="true" receiveShadows="true"/>
+                </TransformGroup>
+                <TransformGroup name="hydraulicPipeArmRight2Ref" translation="-0.074978 -0.000445126 1.14756" rotation="-177.683 -0.664842 179.909" nodeId="583"/>
+                <TransformGroup name="hydraulicPipeArmRightBone" translation="-0.695286 2.74893 -2.49537" rotation="-7.84555 5.81147 -0.799355" nodeId="584"/>
+                <Shape shapeId="80" name="Bgl_tras_do_elevador.001" nodeId="585" materialIds="24" castsShadows="true" receiveShadows="true"/>
+              </TransformGroup>
+              <TransformGroup name="hydraulicPipeArmRight2" translation="-0.798027 1.77519 -0.405557" rotation="174.511 5.19494 -180" clipDistance="300" nodeId="586"/>
+              <TransformGroup name="pipeArmRotatingParts" translation="0.00162616 -0.879991 0.643009" rotation="2.03555e-13 -0 0" clipDistance="300" nodeId="587">
+                <TransformGroup name="pipeArmVentilatorRoot" translation="0.000509911 5.85555 -5.93126" rotation="-180 14.9999 90" nodeId="588">
+                  <Shape shapeId="82" name="Helice" nodeId="589" materialIds="20" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+                </TransformGroup>
+                <TransformGroup name="pipeArmRotatingPart1" translation="-0.0600108 1.11667 -0.66946" clipDistance="300" nodeId="590">
+                  <Shape shapeId="83" name="Elevador embucetiado.001" nodeId="591" materialIds="27" castsShadows="true" receiveShadows="true"/>
+                </TransformGroup>
+                <TransformGroup name="pipeArmRotatingPart2" translation="0.000969849 1.65722 -1.52673" clipDistance="300" nodeId="592">
+                  <Shape shapeId="84" name="Eleva a dor.004" nodeId="593" materialIds="27" castsShadows="true" receiveShadows="true"/>
+                </TransformGroup>
+                <TransformGroup name="pipeArmRotatingPart3" translation="0.000969772 4.1602 -3.61018" clipDistance="300" nodeId="594">
+                  <Shape shapeId="85" name="Eleva a dor.002" nodeId="595" materialIds="27" castsShadows="true" receiveShadows="true"/>
+                </TransformGroup>
+                <TransformGroup name="pipeArmRotatingPart4" translation="0.000969696 5.1298 -5.353" clipDistance="300" nodeId="596">
+                  <Shape shapeId="86" name="654" nodeId="597" materialIds="26" castsShadows="true" receiveShadows="true"/>
+                </TransformGroup>
+                <Shape shapeId="87" name="pipeArmConveyorBelt" translation="0.00175518 3.15975 -3.047" clipDistance="300" nodeId="598" materialIds="6" castsShadows="true" receiveShadows="true"/>
+              </TransformGroup>
+              <TransformGroup name="pipeArmSeperatorRoot" translation="0.00124575 4.95011 -5.28217" rotation="-14.9813 -0 0" nodeId="599">
+                <Shape shapeId="88" name="Testes" nodeId="600" materialIds="26" castsShadows="true" receiveShadows="true">
+                  <TransformGroup name="pipeSeperatorChopperEffect" translation="-0.00175501 -7.43528 5.23188" rotation="14.9813 -0 0" nodeId="601">
+                    <Shape shapeId="89" name="pipeSeperatorChopperEmitter" translation="0.00128607 6.01828 -7.51722" rotation="8.5224e-15 68.0869 -90" clipDistance="100" nodeId="602" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                  </TransformGroup>
+                  <TransformGroup name="ExaustorGEOMAQ" visibility="false" nodeId="603">
+                    <Shape shapeId="90" name="Adesivo" nodeId="604" materialIds="69" castsShadows="true" receiveShadows="true"/>
+                    <Shape shapeId="91" name="Adesivo" nodeId="605" materialIds="69" castsShadows="true" receiveShadows="true"/>
+                  </TransformGroup>
+                  <TransformGroup name="ExaustorUnimil" scale="1.00298 1.3 1.3" visibility="false" nodeId="606">
+                    <Shape shapeId="92" name="plane" nodeId="607" materialIds="85" castsShadows="true" receiveShadows="true"/>
+                    <Shape shapeId="93" name="plane" nodeId="608" materialIds="85" castsShadows="true" receiveShadows="true"/>
+                  </TransformGroup>
+                  <TransformGroup name="Exaustor Torcane" translation="0 0.118502 -0.0269659" scale="1.01884 0.6 0.6" visibility="false" nodeId="609">
+                    <Shape shapeId="94" name="AuroTec" nodeId="610" materialIds="84" castsShadows="true" receiveShadows="true"/>
+                    <Shape shapeId="95" name="AuroTec" nodeId="611" materialIds="84" castsShadows="true" receiveShadows="true"/>
+                  </TransformGroup>
+                  <TransformGroup name="Exaustor Aurotec" translation="0 0.376068 -0.520739" scale="0.708486 1 1" visibility="false" nodeId="612">
+                    <Shape shapeId="96" name="plane" nodeId="613" materialIds="77" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+                    <Shape shapeId="97" name="plane" nodeId="614" materialIds="77" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+                  </TransformGroup>
+                  <TransformGroup name="Exaustor Alta Paulista" translation="0 0.352261 -0.567" scale="0.350974 1 1" visibility="false" nodeId="615">
+                    <Shape shapeId="98" name="plane" translation="1.586 0 0.000242472" nodeId="616" materialIds="76" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+                    <Shape shapeId="99" name="plane" translation="-1.5882 0 0" nodeId="617" materialIds="76" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+                  </TransformGroup>
+                  <Shape shapeId="100" name="Unidade 1" translation="0 -0.055 0" scale="1.01 1 1" visibility="false" nodeId="618" materialIds="29" castsShadows="true" receiveShadows="true"/>
+                  <Shape shapeId="101" name="Unidade 2" translation="0 -0.055 0" scale="1.01 1 1" visibility="true" nodeId="619" materialIds="30" castsShadows="true" receiveShadows="true"/>
+                  <Shape shapeId="101" name="Unidade 3" translation="0 -0.055 0" scale="1.01 1 1" visibility="false" nodeId="620" materialIds="31" castsShadows="true" receiveShadows="true"/>
+                  <Shape shapeId="101" name="Unidade 4" translation="0 -0.055 0" scale="1.01 1 1" visibility="false" nodeId="621" materialIds="32" castsShadows="true" receiveShadows="true"/>
+                  <Shape shapeId="101" name="Unidade 5" translation="0 -0.055 0" scale="1.01 1 1" visibility="false" nodeId="622" materialIds="33" castsShadows="true" receiveShadows="true"/>
+                  <Shape shapeId="101" name="Unidade 6" translation="0 -0.055 0" scale="1.01 1 1" visibility="false" nodeId="623" materialIds="34" castsShadows="true" receiveShadows="true"/>
+                </Shape>
+              </TransformGroup>
+              <TransformGroup name="pipeDischargeNode" translation="-0.00050926 4.41124 -4.98622" rotation="9.12843 -0 0" nodeId="624"/>
+              <TransformGroup name="pipeDischargeFabric" translation="-0.0112732 4.47604 -5.71643" rotation="2.03555e-13 -0 0" clipDistance="300" nodeId="625"/>
+              <TransformGroup name="hydraulicPipeDischarge" translation="-0.509994 4.74347 -5.43778" rotation="-151.547 -0.00199942 180" clipDistance="300" nodeId="626">
+                <TransformGroup name="hydraulicPipeDischarge_punch" translation="8.3572e-16 7.67386e-15 0.1234" clipDistance="300" nodeId="627">
+                  <TransformGroup name="hydraulicPipeDischarge_ref" translation="-3.0262e-13 -2.27374e-15 0.211455" clipDistance="300" nodeId="628"/>
+                </TransformGroup>
+                <TransformGroup name="hydraulicPipeDischargeBone" translation="-0.567318 5.66297 -7.14931" rotation="28.4534 179.998 0.000907077" nodeId="629"/>
+              </TransformGroup>
+              <TransformGroup name="pipeArmLights" translation="-0.00050926 -0.879991 1.69393" nodeId="630">
+                <Light name="workLightPipeLow" translation="0 5.20283 -6.77049" rotation="-58.8453 0 0" clipDistance="75" nodeId="631" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="20" coneAngle="130" dropOff="2"/>
+                <Light name="pipeArmWorkLightBackLeftHigh" translation="0.641646 5.36201 -6.72323" rotation="-66.7808 -13.9954 14.4328" clipDistance="75" nodeId="632" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="90" dropOff="2">
+                  <Light name="pipeArmWorkLightBackRightHigh" translation="-1.19824 -0.149163 0.409821" rotation="0 40 0" clipDistance="75" nodeId="633" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" decayRate="1" range="25" coneAngle="90" dropOff="2"/>
+                </Light>
+              </TransformGroup>
+              <Shape shapeId="102" name="mainBack_ArmChain" translation="-0.00050926 -0.879991 0.643009" clipDistance="300" nodeId="634" materialIds="5" castsShadows="true" receiveShadows="true"/>
+              <TransformGroup name="pipeArmEffectNodes" translation="-0.00050926 -0.879991 1.69393" nodeId="635">
+                <Shape shapeId="103" name="pipeArmEffectEmitterShape" translation="2.06379e-10 5.27848 -6.65924" rotation="-117.516 0 180" clipDistance="300" nodeId="636" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="104" name="pipeArmEffectNode" visibility="false" clipDistance="300" nodeId="637" materialIds="42" castsShadows="true" receiveShadows="true"/>
+                <Shape shapeId="105" name="pipeArmEffectNodeTarget" visibility="false" clipDistance="300" nodeId="638" materialIds="42" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+              </TransformGroup>
+              <TransformGroup name="pipeColParts" translation="-0.00050926 -0.879991 1.69393" rotation="2.03555e-13 -0 0" visibility="false" nodeId="639">
+                <Shape shapeId="106" name="colPart" translation="2.27374e-15 4.90742 -5.89222" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="640" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="107" name="colPart1" translation="3.41061e-15 6.28324 -7.15781" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="641" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="108" name="colPart2" translation="0 2.80626 -3.4909" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="642" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="109" name="colPart3" translation="-1.13687e-15 1.3768 -2.17171" compoundChild="true" collisionMask="4202626" density="0.001" nodeId="643" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+              </TransformGroup>
+              <Shape shapeId="110" name="pipeArm_decals" translation="0.00187637 2.60431 -3.09189" clipDistance="30" nodeId="644" materialIds="7" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+              <Shape shapeId="111" name="Elevador suporte secundario" nodeId="645" materialIds="27" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="112" name="Borrachinha" nodeId="646" materialIds="27" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="113" name="Tampa" visibility="false" nodeId="647" materialIds="26" castsShadows="true" receiveShadows="true"/>
+              <TransformGroup name="Bone.002" translation="-0.566908 0.678584 -0.3116" rotation="-2.50448e-06 -0 0" nodeId="648"/>
+              <TransformGroup name="Bone.002" translation="-0.583829 0.725769 -0.305838" rotation="-2.50448e-06 -0 0" nodeId="649"/>
+            </Shape>
+            <TransformGroup name="hydraulicPipeBaseRotLeftRef" translation="0.1 -0.0874749 -0.138646" rotation="0 180 0" nodeId="650"/>
+            <TransformGroup name="hydraulicPipeBaseRotRightRef" translation="-0.1 -0.0874749 -0.138646" rotation="0 180 0" nodeId="651"/>
+            <TransformGroup name="trailerAttacherJointBack" translation="-7.78604e-08 0.0709341 -0.930249" rotation="0 90 0" clipDistance="300" nodeId="652"/>
+            <Shape shapeId="114" name="trailerAttacher" translation="0 -0.678991 1.79942" scale="100 100 100" clipDistance="300" nodeId="653" materialIds="4" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+          <TransformGroup name="hydraulicPipeBaseRotRight" translation="-0.0999998 -0.0874749 0.23" rotation="180 -5.00896e-06 180" clipDistance="300" nodeId="654">
+            <TransformGroup name="hydraulicPipeBaseRotRightPunch" translation="3.9019e-07 -1.42109e-16 -0.317134" clipDistance="300" nodeId="655"/>
+          </TransformGroup>
+          <TransformGroup name="hydraulicPipeBaseRotLeft" translation="0.1 -0.0874749 0.229492" rotation="0 180 0" clipDistance="300" nodeId="656">
+            <TransformGroup name="hydraulicPipeBaseRotLeftPunch" translation="2.31198e-07 -1.42109e-16 -0.318306" clipDistance="300" nodeId="657"/>
+          </TransformGroup>
+          <TransformGroup name="ringMountHydraulicRoot" translation="3.05176e-07 2.07697 -0.000122685" nodeId="658">
+            <TransformGroup name="ringMountHydraulic" translation="-1.52588e-07 -0.00344986 -3.1395e-05" clipDistance="300" nodeId="659">
+              <TransformGroup name="hydraulicPipeArmLeftRef" translation="0.696 -0.487 -0.495986" rotation="13.5 5.866 4.99578e-17" nodeId="660"/>
+              <TransformGroup name="hydraulicPipeArmRightRef" translation="-0.696 -0.487 -0.495986" rotation="13.5 -5.866 0" nodeId="661"/>
+            </TransformGroup>
+          </TransformGroup>
+          <Shape shapeId="115" name="Primario" translation="-0.000509262 2.41111 -0.101999" nodeId="662" materialIds="21" castsShadows="true" receiveShadows="true">
+            <TransformGroup name="pipeSeperatorChopperEffects" translation="-4.07454e-10 -3.40242 2.016" nodeId="663">
+              <Shape shapeId="116" name="pipeSeperatorEmitterChopper" translation="-0.00744012 3.50243 -2.89394" rotation="-89.9998 49.3242 -89.9998" clipDistance="100" nodeId="664" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+              <Shape shapeId="117" name="pipeSeperatorEmitterSmoke" translation="0.000592807 3.4904 -2.88398" rotation="-89.9999 49.3244 -89.9998" clipDistance="100" nodeId="665" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </TransformGroup>
+            <TransformGroup name="fruitPreparerDropArea" translation="-4.07454e-10 -3.40242 -2.97214" nodeId="666">
+              <TransformGroup name="fruitPreparerDropAreaStart" translation="1.5 0 0" nodeId="667"/>
+              <TransformGroup name="fruitPreparerDropAreaWidth" translation="-0.8 0 0" nodeId="668"/>
+              <TransformGroup name="fruitPreparerDropAreaHeight" translation="0.8 0 -1.6" nodeId="669"/>
+            </TransformGroup>
+            <TransformGroup name="pipeSeperator01Bone" translation="0.695509 3.60691 -2.39386" nodeId="670"/>
+            <TransformGroup name="ExaustorGEOMAQ" visibility="false" nodeId="671">
+              <Shape shapeId="118" name="Adesivo" nodeId="672" materialIds="69" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="119" name="Adesivo" nodeId="673" materialIds="69" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <TransformGroup name="ExaustorUnimil" translation="0 0.0516648 -0.461424" scale="1.00918 1.25 1.25" visibility="false" nodeId="674">
+              <Shape shapeId="120" name="plane" nodeId="675" materialIds="85" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="121" name="plane" nodeId="676" materialIds="85" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <TransformGroup name="Exaustor AuroTec" visibility="false" nodeId="677">
+              <Shape shapeId="122" name="AuroTec" nodeId="678" materialIds="84" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="123" name="AuroTec" nodeId="679" materialIds="84" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <TransformGroup name="Exaustor Aurotec" translation="0 0.171005 -0.307978" visibility="false" nodeId="680">
+              <Shape shapeId="96" name="plane" nodeId="681" materialIds="77" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+              <Shape shapeId="97" name="plane" nodeId="682" materialIds="77" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+            </TransformGroup>
+            <TransformGroup name="Exaustor Alta Paulista" translation="-0.79 0.155568 -0.265" visibility="false" nodeId="683">
+              <Shape shapeId="98" name="plane" translation="1.586 0 0.000242472" nodeId="684" materialIds="76" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+              <Shape shapeId="99" name="plane" nodeId="685" materialIds="76" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+            </TransformGroup>
+          </Shape>
+          <Shape shapeId="124" name="separatorChain" translation="-0.000509262 -0.808885 0.863411" clipDistance="300" nodeId="686" materialIds="5" castsShadows="true" receiveShadows="true"/>
+          <TransformGroup name="separatorEdge" translation="-6.86646e-07 1.84858 0.361" clipDistance="300" nodeId="687"/>
+        </TransformGroup>
+        <TransformGroup name="rotatingParts" clipDistance="300" nodeId="688">
+          <TransformGroup name="rotatingPartFeederTop" translation="-0.000509224 1.29896 3.21305" clipDistance="300" nodeId="689"/>
+          <TransformGroup name="rotatingPartFeederBottom" translation="0.000451221 0.712878 2.80557" clipDistance="300" nodeId="690"/>
+          <TransformGroup name="rotatingPartCutterBottomLeft" translation="0.31729 0.213822 2.24277" rotation="-0.00102136 17.5458 -90.0066" clipDistance="300" nodeId="691"/>
+          <TransformGroup name="rotatingPartCutterBottomRight" translation="-0.313304 0.213519 2.24478" rotation="-0.000965688 17.5458 -90.0066" clipDistance="300" nodeId="692"/>
+          <TransformGroup name="rotatingPartLower01" translation="0.0005093 0.355412 1.76186" clipDistance="300" nodeId="693"/>
+          <TransformGroup name="rotatingPartLower02" translation="0.0005093 0.502574 1.45519" clipDistance="300" nodeId="694"/>
+          <TransformGroup name="rotatingPartLower03" translation="0.0005093 0.669796 1.16709" clipDistance="300" nodeId="695"/>
+          <TransformGroup name="rotatingPartLower04" translation="-0.000990753 0.902398 0.884092" clipDistance="300" nodeId="696"/>
+          <TransformGroup name="rotatingPartLower05" translation="-0.000990753 1.17765 0.660111" clipDistance="300" nodeId="697"/>
+          <TransformGroup name="rotatingPartLower06" translation="-0.000990753 1.4566 0.421299" clipDistance="300" nodeId="698"/>
+          <TransformGroup name="rotatingPartLower07" translation="0.000129738 1.76179 0.123811" clipDistance="300" nodeId="699"/>
+          <TransformGroup name="rotatingPartUpper01" translation="-0.000664043 0.660908 1.89923" clipDistance="300" nodeId="700"/>
+          <TransformGroup name="rotatingPartUpper02" translation="-0.00172626 0.761611 1.51012" clipDistance="300" nodeId="701"/>
+          <TransformGroup name="rotatingPartUpper03" translation="8.74329e-05 1.0494 1.10094" clipDistance="300" nodeId="702"/>
+          <TransformGroup name="rotatingPartUpper04" translation="-0.00120838 1.33227 0.858438" clipDistance="300" nodeId="703"/>
+          <TransformGroup name="rotatingPartUpper05" translation="-3.14713e-06 1.61481 0.632503" clipDistance="300" nodeId="704"/>
+          <TransformGroup name="rotatingPartUpper06" translation="-0.0971902 2.03277 0.392038" clipDistance="300" nodeId="705"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="workAreas" translation="0 0 -1.05092" clipDistance="300" nodeId="706">
+        <TransformGroup name="workAreaStart" translation="1.3 0 5.74776" clipDistance="300" nodeId="707"/>
+        <TransformGroup name="workAreaWidth" translation="-1.3 0 5.74776" clipDistance="300" nodeId="708"/>
+        <TransformGroup name="workAreaHeight" translation="1.3 0 4.74776" clipDistance="300" nodeId="709"/>
+        <TransformGroup name="groundReferenceNode" translation="0 0 5.26424" nodeId="710"/>
+      </TransformGroup>
+      <TransformGroup name="testAreas" nodeId="711">
+        <TransformGroup name="testAreaLeft" nodeId="712">
+          <TransformGroup name="testAreaLeftStart" translation="0.874563 0 5.61022" nodeId="713"/>
+          <TransformGroup name="testAreaLeftWidth" translation="0.291521 0 5.61022" nodeId="714"/>
+          <TransformGroup name="testAreaLeftHeight" translation="0.874563 0 5.19965" nodeId="715"/>
+        </TransformGroup>
+        <TransformGroup name="testAreaMiddle" nodeId="716">
+          <TransformGroup name="testAreaMiddleStart" translation="0.291521 0 5.61022" nodeId="717"/>
+          <TransformGroup name="testAreaMiddleWidth" translation="-0.291521 0 5.61022" nodeId="718"/>
+          <TransformGroup name="testAreaMiddleHeight" translation="0.291521 0 5.19965" nodeId="719"/>
+        </TransformGroup>
+        <TransformGroup name="testAreaRight" nodeId="720">
+          <TransformGroup name="testAreaRightStart" translation="-0.291521 0 5.61022" nodeId="721"/>
+          <TransformGroup name="testAreaRightWidth" translation="-0.874563 0 5.61022" nodeId="722"/>
+          <TransformGroup name="testAreaRightHeight" translation="-0.291521 0 5.19965" nodeId="723"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionAreas" nodeId="724">
+        <TransformGroup name="tipOcclusionAreaStart" translation="1.59161 0 1.90901" nodeId="725"/>
+        <TransformGroup name="tipOcclusionAreaWidth" translation="-1.592 0 1.90901" nodeId="726"/>
+        <TransformGroup name="tipOcclusionAreaHeight" translation="1.592 0 -2.02287" nodeId="727"/>
+      </TransformGroup>
+      <TransformGroup name="effectNodes" nodeId="728">
+        <TransformGroup name="cutterEffectLinkNode" translation="-7.36104e-16 0 5.86996" rotation="0 180 0" nodeId="729"/>
+        <TransformGroup name="pipeParticlePlanes" nodeId="730">
+          <Shape shapeId="125" name="pipeParticlePlaneEmitterShape" translation="3.9097e-09 2.04265 -0.958391" rotation="-52.5996 0 0" clipDistance="300" nodeId="731" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="threshingParticleSystem" translation="0 0.431081 2.76321" scale="0.75 1 1" nodeId="732"/>
+        <Shape shapeId="126" name="particleEmitterCleaningDust" translation="0 1.03566 0.221669" rotation="114.833 0 0" scale="0.8 1 1" clipDistance="300" nodeId="733" materialIds="48" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+      </TransformGroup>
+      <TransformGroup name="visuals" translation="0 0 -1.05" clipDistance="300" nodeId="734">
+        <Shape shapeId="127" name="Chassi" nodeId="735" materialIds="38,38" castsShadows="true" receiveShadows="true">
+          <Shape shapeId="128" name="Tanque" translation="0.944673 1.24749 1.05361" rotation="6.10666e-13 -0 0" scale="0.3 1 1" nodeId="736" materialIds="22" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="129" name="Frente" translation="-0.72 0.94 3.6878" rotation="6.10666e-13 -0 0" nodeId="737" materialIds="86" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="130" name="cube" translation="3.51309 0 0" nodeId="738" materialIds="86" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="131" name="cube" translation="1.81334 -0.131553 -7.62473" nodeId="739" materialIds="86" castsShadows="true" receiveShadows="true"/>
+          </Shape>
+          <Shape shapeId="132" name="Tampa E" translation="1.226 1.60863 3.53876" rotation="0 1.44635e-27 -5.48506e-13" nodeId="740" materialIds="26" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="133" name="Adesivo 1" nodeId="741" materialIds="66" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="134" name="Adesivo 2" nodeId="742" materialIds="67" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+            <Shape shapeId="135" name="Adesivo 3" nodeId="743" materialIds="68" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+            <Shape shapeId="136" name="Grade" translation="-1.23715 -1.60863 -2.48876" rotation="90 5.6009e-27 5.48506e-13" nodeId="744" materialIds="51" castsShadows="true" receiveShadows="true"/>
+          </Shape>
+          <Shape shapeId="137" name="Tampa D" translation="-1.18433 1.60863 3.52753" rotation="1.01778e-12 -0 6.68588e-13" nodeId="745" materialIds="26" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="138" name="Grade" nodeId="746" materialIds="51" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="139" name="Adesivo 1" nodeId="747" materialIds="66" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="140" name="Adesivo 3" nodeId="748" materialIds="68" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+          </Shape>
+          <Shape shapeId="141" name="Fundo" translation="0 -1.66533e-16 1.06306" rotation="90 -0 0" scale="0.01 0.01 0.01" nodeId="749" materialIds="28" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="142" name="Motor" translation="-0.626252 -0.102177 2.41487" rotation="-1.40571e-20 90 0" scale="1.7365 1.16189 1.72622" nodeId="750" materialIds="26" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="143" name="Extintor" translation="0.906493 2.46963 1.1474" rotation="-2.79989e-20 90 0" scale="1.3 1.3 1.3" clipDistance="50" nodeId="751" materialIds="52" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="144" name="ou2Decals" translation="-4.22338e-07 0.173562 0.115289" clipDistance="50" nodeId="752" materialIds="53" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          </Shape>
+          <TransformGroup name="Raizen" translation="0 0 1.05" rotation="2.03555e-13 -0 0" visibility="false" nodeId="753">
+            <Shape shapeId="145" name="Raizen" translation="1.37308 1.87338 -0.686073" rotation="0 -1.857 0" nodeId="754" materialIds="70" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="146" name="plane" translation="-0.00142241 -0.254889 -0.019032" nodeId="755" materialIds="71" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="145" name="Raizen" translation="-0.748148 3.62513 1.49904" rotation="180 2.63152 180" nodeId="756" materialIds="70" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="146" name="plane" translation="-0.00142241 -0.254889 -0.019032" nodeId="757" materialIds="71" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="145" name="Raizen" translation="-1.20404 1.87338 0.214173" rotation="-180 0.785088 -180" nodeId="758" materialIds="70" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="146" name="plane" translation="-0.00142241 -0.254889 -0.019032" nodeId="759" materialIds="71" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </TransformGroup>
+          <Shape shapeId="147" name="Lanterna alta" translation="0.024565 0.642402 1.97732" nodeId="760" materialIds="38" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="148" name="Suportes" translation="-0.64 0.647598 -2.15232" scale="0.158964 0.075 0.075" nodeId="761" materialIds="87" castsShadows="true" receiveShadows="true" distanceBlending="false">
+              <Shape shapeId="148" name="cube" translation="8.05213 0 0" nodeId="762" materialIds="87" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+            </Shape>
+          </Shape>
+          <Shape shapeId="149" name="Triangulo" translation="1.07716 2.25025 -0.123088" visibility="false" nodeId="763" materialIds="43" castsShadows="true" receiveShadows="true"/>
+          <TransformGroup name="Mangueiras" translation="0 0 1.05" nodeId="764">
+            <Shape shapeId="150" name="Mangueiras" nodeId="765" materialIds="22" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="151" name="Luiz baiano" nodeId="766" materialIds="22" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="152" name="Mangueira" rotation="-1.21329e-20 2.03555e-13 -90" nodeId="767" materialIds="22" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+        </Shape>
+        <Shape shapeId="153" name="Radiador" translation="0 0 1.05" nodeId="768" materialIds="41" castsShadows="true" receiveShadows="true"/>
+        <Shape shapeId="154" name="Chassi" translation="0 0 1.051" nodeId="769" materialIds="26" castsShadows="true" receiveShadows="true">
+          <TransformGroup name="Rolos" translation="0 0 -0.00100005" nodeId="770">
+            <Shape shapeId="155" name="Rolo" translation="0 1.34829 -0.00406262" nodeId="771" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="156" name="Rolo" translation="0 1.44 -0.381058" nodeId="772" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="157" name="Rolo" translation="0 1.7006 -0.742082" nodeId="773" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="158" name="Rolo" translation="0 0.978584 -0.313882" nodeId="774" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="159" name="Rolo" translation="0 1.16399 -0.725131" nodeId="775" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="160" name="Rolo" translation="0 1.44 -1.05" nodeId="776" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="161" name="Rolo" translation="0 0.755089 -0.00381074" nodeId="777" materialIds="26" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="155" name="Rolo" translation="0 1.1414 0.361949" nodeId="778" materialIds="26" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+        </Shape>
+        <Shape shapeId="162" name="Cabine" translation="0 2.005 3.673" nodeId="779" materialIds="38" castsShadows="true" receiveShadows="true">
+          <TransformGroup name="Animacoes" translation="-0.075 -2.14106 -3.91175" scale="0.9975 1.01332 0.97755" nodeId="780">
+            <TransformGroup name="Porta E" translation="0.86095 3.04394 3.8506" rotation="8.27646 -0.708 1.109" scale="1.0025 0.987582 1.02232" nodeId="781">
+              <Shape shapeId="163" name="Porta E" rotation="4.75907e-05 0 -5.78391e-05" nodeId="782" materialIds="37" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="164" name="DoorWindowsLeft" nodeId="783" materialIds="89" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="165" name="stick door2" nodeId="784" materialIds="14" castsShadows="true" receiveShadows="true"/>
+                </Shape>
+                <Shape shapeId="166" name="ICBouton" translation="-0.113599 -0.161983 -1.04991" rotation="-179.616 -3.829 174.251" scale="0.978434 1.01231 0.997508" nodeId="785" materialIds="44" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="786" materialIds="44" castsShadows="true" receiveShadows="true"/>
+                </Shape>
+              </Shape>
+            </TransformGroup>
+            <TransformGroup name="Porta D" translation="-0.827132 3.044 3.85713" rotation="8.27646 -0.708 -1.10912" scale="1.0025 0.987582 1.02232" nodeId="787">
+              <Shape shapeId="168" name="porta D" rotation="4.58992e-05 0 -1.04366e-06" nodeId="788" materialIds="39" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="169" name="DoorWindowRite" translation="0.0335154 0 0.00291998" nodeId="789" materialIds="89" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="170" name="stick door2" nodeId="790" materialIds="14" castsShadows="true" receiveShadows="true"/>
+                </Shape>
+                <Shape shapeId="166" name="ICBouton" translation="0.128761 -0.150843 -1.10242" scale="0.978434 1.01231 0.997508" nodeId="791" materialIds="44" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="792" materialIds="44" castsShadows="true" receiveShadows="true"/>
+                </Shape>
+              </Shape>
+            </TransformGroup>
+            <TransformGroup name="limpador" translation="0.075188 -0.365897 0.0073719" scale="1.07769 1.06087 1.09969" nodeId="793">
+              <TransformGroup name="limpador" translation="-0.0158265 3.85324 3.85741" rotation="10.3958 0.471305 -6.21223e-18" nodeId="794">
+                <Shape shapeId="171" name="limpador" clipDistance="300" nodeId="795" materialIds="18" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="172" name="parafuso" translation="0.0475559 -4.486 -3.09852" rotation="8.53774e-07 -0 6.67011e-09" clipDistance="30" nodeId="796" materialIds="9" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                  <TransformGroup name="limpador" translation="-0.686439 -0.704536 -0.123559" rotation="154.793 39.2635 -171.375" nodeId="797">
+                    <Shape shapeId="173" name="limpador" rotation="8.53774e-06 1.70755e-06 -1.70755e-06" clipDistance="300" nodeId="798" materialIds="18" castsShadows="true" receiveShadows="true">
+                      <Shape shapeId="174" name="limpador" translation="0.0592949 0.0120354 0.00399256" rotation="34.243 -49.5994 -70.1863" clipDistance="300" nodeId="799" materialIds="18" castsShadows="true" receiveShadows="true">
+                        <Shape shapeId="175" name="parafuso" translation="3.53345 -1.81786 -2.79247" rotation="1.70755e-06 -1.70755e-06 1.70755e-06" clipDistance="30" nodeId="800" materialIds="9" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+                      </Shape>
+                    </Shape>
+                  </TransformGroup>
+                </Shape>
+              </TransformGroup>
+              <TransformGroup name="fixLimpador" translation="-0.0749112 3.84163 3.92374" rotation="-40.4141 63.1127 0" nodeId="801"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="ICs" translation="-0.075 -2.28376 -3.91145" scale="1.008 1.034 0.998" nodeId="802">
+            <Shape shapeId="166" name="ICBouton" translation="0.443098 2.64287 3.84066" rotation="90.199 76.7436 90.2145" scale="0.979535 0.979974 0.989583" nodeId="803" materialIds="44" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="804" materialIds="44" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="166" name="ICBouton" translation="0.359697 2.64285 3.84073" rotation="90.1985 76.7439 90.2145" scale="0.979535 0.979974 0.989583" nodeId="805" materialIds="44" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="806" materialIds="44" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="166" name="ICBouton" translation="0.531476 2.64289 3.84059" rotation="90.1985 76.744 90.2145" scale="0.979535 0.979974 0.989583" nodeId="807" materialIds="44" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="808" materialIds="44" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </TransformGroup>
+          <TransformGroup name="Volante" translation="-0.0750001 -2.27429 -3.84933" rotation="0 0 -2.29285e-09" scale="1.05028 1.09999 1.05028" nodeId="809">
+            <TransformGroup name="1" translation="0.0734286 2.20108 3.39989" rotation="7.5 -0 0" scale="1.225 1.12602 1.07116" nodeId="810">
+              <Shape shapeId="176" name="wolantPart02" translation="0.065 0.331825 -0.016" rotation="-12 -2.86395e-22 7.95139e-16" clipDistance="300" nodeId="811" materialIds="62" castsShadows="true" receiveShadows="true">
+                <TransformGroup name="steeringBase" translation="-0.0580655 0.228015 0.00364637" rotation="4.21521 -1.2019e-09 2.05614e-09" scale="0.816113 0.896335 0.925406" nodeId="812">
+                  <TransformGroup name="steeringWheel" translation="0 0 -0.000266596" nodeId="813">
+                    <TransformGroup name="player_rightHand" translation="-0.174463 0.141929 0.00350627" rotation="-0.979862 -4.48305 45.2101" nodeId="814"/>
+                    <TransformGroup name="player_leftHand" translation="0.183976 0.121796 0.0033405" rotation="25.7548 -13.371 -86.3684" nodeId="815"/>
+                    <Shape shapeId="177" name="kierownica" rotation="0 180 0" nodeId="816" materialIds="16" castsShadows="true" receiveShadows="true">
+                      <Shape shapeId="178" name="AO2.028" rotation="32.35 180 0" nodeId="817" materialIds="47" castsShadows="true" receiveShadows="true"/>
+                    </Shape>
+                  </TransformGroup>
+                </TransformGroup>
+                <Shape shapeId="166" name="ICBouton" translation="-0.0746359 0.0891204 -0.106427" rotation="90.1525 71.9708 90.1405" scale="0.867951 0.819128 0.775303" nodeId="818" materialIds="44" castsShadows="true" receiveShadows="true">
+                  <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="819" materialIds="44" castsShadows="true" receiveShadows="true"/>
+                </Shape>
+              </Shape>
+              <TransformGroup name="kolumna_kierownicy" translation="0.00453123 0.343694 -0.0943081" rotation="9.94344e-34 0 2.38165e-09" scale="0.816113 0.888089 0.933323" nodeId="820"/>
+              <Shape shapeId="179" name="wolantPart01" translation="0 0.00882566 0.10168" rotation="-8.64234 0 0" clipDistance="300" nodeId="821" materialIds="62" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <Shape shapeId="166" name="ICBouton" translation="0.181026 2.2085 3.33601" rotation="90.201 18.5501 90.0012" scale="0.921769 0.930205 0.949746" nodeId="822" materialIds="44" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="823" materialIds="44" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </TransformGroup>
+          <Shape shapeId="180" name="Banco" translation="-0.096 0.259009 -1.16801" rotation="0 0 -2.29286e-09" scale="0.9996 1 0.99975" nodeId="824" materialIds="17" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="181" name="seatDecal" translation="-0.121807 0.456839 0.285677" scale="1.17025 1.01111 1.02288" clipDistance="100" nodeId="825" materialIds="57" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="182" name="podlokietnik" translation="0.352493 0.413361 0.094193" rotation="90 -0 0" scale="1.17025 1.02288 1.01111" clipDistance="300" nodeId="826" materialIds="62" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="183" name="monitor" translation="-0.431624 0.403886 0.566275" rotation="9.06826e-34 -5.00126 2.29193e-09" scale="1 1 1.00025" clipDistance="300" nodeId="827" materialIds="61" castsShadows="true" receiveShadows="true">
+              <TransformGroup name="Telas" translation="0 0 4.18425e-05" rotation="-5.95148e-06 8.96821e-06 5.18803e-07" scale="0.9996 1 0.9996" nodeId="828">
+                <Shape shapeId="184" name="Tela principal" translation="0.011 0.172364 -0.0157223" rotation="0 5.00001 0" nodeId="829" materialIds="82" distanceBlending="false"/>
+                <Shape shapeId="184" name="Tela 2" translation="0.0114914 0.172364 -0.0157223" rotation="0 5.00001 0" visibility="false" nodeId="830" materialIds="80" distanceBlending="false"/>
+                <Shape shapeId="184" name="Tela3 " translation="0.0121988 0.172364 -0.0157842" rotation="0 5.00001 0" visibility="false" nodeId="831" materialIds="81" distanceBlending="false"/>
+              </TransformGroup>
+              <Shape shapeId="185" name="ICBouton" translation="-0.0883541 0.259118 -0.0718067" rotation="26.0297 -44.2311 0" scale="0.4 0.4 0.4" nodeId="832" materialIds="44" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="186" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="833" materialIds="44" castsShadows="true" receiveShadows="true"/>
+              </Shape>
+              <Shape shapeId="185" name="ICBouton" translation="-0.00611189 0.259 0.00586128" rotation="26.0297 -44.2311 0" scale="0.4 0.4 0.4" nodeId="834" materialIds="44" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="186" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="835" materialIds="44" castsShadows="true" receiveShadows="true"/>
+              </Shape>
+              <Shape shapeId="185" name="ICBouton" translation="0.0789901 0.259 0.0887091" rotation="26.0297 -44.2311 0" scale="0.4 0.4 0.4" nodeId="836" materialIds="44" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="186" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="837" materialIds="44" castsShadows="true" receiveShadows="true"/>
+              </Shape>
+            </Shape>
+            <Shape shapeId="187" name="siedzenie 2015" translation="0.0470569 0.538739 0.574949" scale="1.17025 1.01111 1.02288" clipDistance="300" nodeId="838" materialIds="59" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="188" name="seatBaseMain" translation="0.0376948 -0.188006 0.281156" rotation="0 0.874094 0" scale="1.17021 3.03333 1.02293" nodeId="839" materialIds="46" castsShadows="true" receiveShadows="true"/>
+            <TransformGroup name="joystickRot" translation="-0.330124 0.352744 0.45358" rotation="15.005 -18.858 0" scale="1 1.00003 1.00037" nodeId="840">
+              <Shape shapeId="189" name="Joystick" clipDistance="300" nodeId="841" materialIds="60" castsShadows="true" receiveShadows="true">
+                <TransformGroup name="playerRightHandTarget" translation="-0.0101864 0.143828 0.017936" rotation="-90 90 0" nodeId="842"/>
+                <Shape shapeId="190" name="interiorDecal5" translation="0.00253305 0.23265 0.0361067" clipDistance="30" nodeId="843" materialIds="58" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+              </Shape>
+            </TransformGroup>
+            <Camera name="indoorCamera" translation="0.0964389 1.0281 0.0707978" rotation="180 -0 180" scale="1.0004 1 1.00025" nodeId="844" fov="75" nearClip="0.1" farClip="4000" orthographicHeight="1"/>
+            <Shape shapeId="166" name="ICBouton" translation="-0.285442 0.486833 0.164248" rotation="0 -0 90" scale="0.979693 1.01148 0.997899" nodeId="845" materialIds="44" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="167" name="greyRing" translation="-8.7086e-08 8.7086e-08 0.00220246" nodeId="846" materialIds="44" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </Shape>
+          <Shape shapeId="191" name="starFire" translation="0 1.66614 0.521161" clipDistance="300" nodeId="847" materialIds="64" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="192" name="decals" clipDistance="50" nodeId="848" materialIds="65" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          </Shape>
+          <TransformGroup name="Player Root" translation="-3.8147e-08 -2.00489 -2.49653" clipDistance="300" nodeId="849">
+            <TransformGroup name="playerSkin" translation="0 2.67134 1.55595" clipDistance="300" nodeId="850"/>
+            <TransformGroup name="playerLeftFootTarget" translation="0.2 2.1 1.9" clipDistance="300" nodeId="851"/>
+            <TransformGroup name="playerRightFootTarget" translation="-0.2 2.1 1.9" rotation="0 0 -5.04628e-17" clipDistance="300" nodeId="852"/>
+          </TransformGroup>
+          <TransformGroup name="Luzes" translation="0 1.8 -0.204936" nodeId="853">
+            <Shape shapeId="193" name="frontLightStatic" translation="-0.349449 -0.113163 0.644329" rotation="90 -2.06188 -9.34662e-08" scale="2.20972 0.842672 1.07568" clipDistance="35" nodeId="854" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="0.349 -0.113163 0.644329" rotation="90 -2.06188 -9.34662e-08" scale="2.20972 0.842672 1.07568" clipDistance="35" nodeId="855" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="0.541812 -0.113163 0.606697" rotation="90 -2.06188 -9.34662e-08" scale="2.20972 0.842672 1.07568" clipDistance="35" nodeId="856" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="-0.542 -0.113163 0.606697" rotation="90 -2.06188 -9.34662e-08" scale="2.20972 0.842672 1.07568" clipDistance="35" nodeId="857" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="-0.717108 -0.126301 0.568522" rotation="90 -33.15 -1.543e-06" scale="1.12673 0.843 1.076" clipDistance="35" nodeId="858" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="0.717 -0.126301 0.568522" rotation="90 33.15 -1.543e-06" scale="1.12673 0.843 1.076" clipDistance="35" nodeId="859" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="0.84841 -0.133108 0.508059" rotation="90 55.917 -1.114e-07" scale="1.12673 0.843 1.076" clipDistance="35" nodeId="860" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="193" name="frontLightStatic" translation="-0.848 -0.133 0.508059" rotation="90 -55.917 -1.114e-07" scale="1.12673 0.843 1.076" clipDistance="35" nodeId="861" materialIds="13" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          </TransformGroup>
+          <TransformGroup name="espelhos" translation="0 -2.51183 -3.90454" scale="1.075 1.075 1.075" nodeId="862">
+            <Shape shapeId="194" name="mirror_decal01" translation="1.6068 3.51521 3.2838" rotation="-92.0522 33.8366 0" clipDistance="20" nodeId="863" materialIds="50" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="195" name="mirror_decal02" translation="-1.60341 3.51472 3.27674" rotation="-92.0522 -33.8361 -2.56965e-07" clipDistance="20" nodeId="864" materialIds="50" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+          </TransformGroup>
+          <Shape shapeId="196" name="Cabine" translation="0 -2.51403 -3.90247" scale="1.075 1.075 1.075" nodeId="865" materialIds="35" castsShadows="true" receiveShadows="true">
+            <TransformGroup name="partesLuzes" translation="0 0.0193737 -0.0464245" nodeId="866">
+              <Shape shapeId="197" name="worklightFrontStatic" clipDistance="300" nodeId="867" materialIds="15" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="198" name="cabine" clipDistance="300" nodeId="868" materialIds="19" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="199" name="Luz" nodeId="869" materialIds="36" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <Shape shapeId="200" name="Vidros" translation="-0.022384 3.53792 2.26038" rotation="-5.97642e-06 0 -2.29285e-09" scale="0.977 0.846512 0.846512" nodeId="870" materialIds="88" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="201" name="Windshield_Plane_009" translation="0.0223759 -3.55237 -1.41717" rotation="0 -2.60475e-23 -1.98837e-16" scale="0.999738 1 1" nodeId="871" materialIds="88" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="202" name="Banco do sapo" translation="-0.0438971 0.337275 0.570739" rotation="0 -2.25686e-23 -2.29285e-09" scale="0.976744 0.846512 0.847" clipDistance="300" nodeId="872" materialIds="63" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="203" name="buddySeat 2015" translation="0.47468 2.928 2.42935" rotation="-5.97297e-06 -0 0" clipDistance="300" nodeId="873" materialIds="63" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="204" name="Fridge" translation="0.518023 2.72648 2.51737" scale="1 1 0.999423" nodeId="874" materialIds="46" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="205" name="Carpete" translation="-0.0224651 2.43596 2.87268" rotation="-5.97642e-06 -2.25686e-23 -2.29285e-09" scale="0.976744 0.846512 0.847" nodeId="875" materialIds="46" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="206" name="Teto" translation="-0.0595814 3.85953 3.36507" rotation="-5.97642e-06 0 -2.29285e-09" scale="0.976744 0.846512 0.817" nodeId="876" materialIds="46" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="207" name="Parte traz" translation="0 0.473515 1.30692" rotation="90 0 0" scale="0.009 0.00930232 0.00930232" nodeId="877" materialIds="40" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="208" name="Pilar" translation="0 0.473515 1.30692" rotation="90 -0 0" scale="0.00930232 0.00930232 0.00930232" nodeId="878" materialIds="22" castsShadows="true" receiveShadows="true"/>
+          </Shape>
+        </Shape>
+        <TransformGroup name="exhaustEffect" translation="-1.07465 3.95488 1.24451" rotation="-64.6828 -7.2953 -3.43756" nodeId="879"/>
+        <TransformGroup name="Motorizaco" translation="0 0 1.051" nodeId="880">
+          <TransformGroup name="CH 570" scale="1.025 1 1" visibility="false" nodeId="881">
+            <Shape shapeId="209" name="Motorizaco" translation="1.362 1.755 0.195" rotation="90 90 0" scale="0.34492 1 0.234977" nodeId="882" materialIds="78" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="209" name="Motorizaco" translation="-1.204 1.75497 0.195" rotation="180 -90 -90" scale="0.34492 1 0.234977" nodeId="883" materialIds="78" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="209" name="Adesivo JD" translation="1.362 1.839 0.192578" rotation="90 90 0" scale="0.675355 1 0.436235" nodeId="884" materialIds="83" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="209" name="Adesivo JD" translation="-1.204 1.839 0.195" rotation="-90 -90 180" scale="0.675355 1 0.436235" nodeId="885" materialIds="83" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+          <TransformGroup name="CH 670" scale="1.025 1 1" visibility="false" nodeId="886">
+            <Shape shapeId="209" name="Motorizaco" translation="1.362 1.755 0.195" rotation="90 90 0" scale="0.34492 1 0.234977" nodeId="887" materialIds="79" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="209" name="Motorizaco" translation="-1.204 1.75497 0.195" rotation="180 -90 -90" scale="0.34492 1 0.234977" nodeId="888" materialIds="79" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="209" name="Adesivo JD" translation="1.362 1.839 0.192578" rotation="90 90 0" scale="0.675355 1 0.436235" nodeId="889" materialIds="83" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="209" name="Adesivo JD" translation="-1.204 1.839 0.195" rotation="-90 -90 180" scale="0.675355 1 0.436235" nodeId="890" materialIds="83" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="transform" translation="1.111 1.27619 2.388" nodeId="891">
+          <Shape shapeId="210" name="ventilador" nodeId="892" materialIds="49" castsShadows="true" receiveShadows="true"/>
+        </TransformGroup>
+        <TransformGroup name="Adesivos" translation="0 0 1.05" nodeId="893">
+          <Shape shapeId="211" name="Adesivo 1" translation="-0.731 1.47624 -0.718992" rotation="180 0 -180" scale="0.108222 0.108222 0.108222" nodeId="894" materialIds="73" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+          <Shape shapeId="212" name="Adesivo 1" translation="0.741 2.19721 -1.41159" rotation="180 -75.5872 -180" nodeId="895" materialIds="66" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="212" name="Adesivo 1" translation="-0.685045 2.19721 -1.42597" rotation="180 75.587 -180" nodeId="896" materialIds="66" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="213" name="Adesivo 2" translation="1.17749 1.75496 2.55253" rotation="0 -90 0" scale="0.125 0.125 0.125" nodeId="897" materialIds="74" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+          <Shape shapeId="214" name="Adesivo 3" translation="0.781345 2.21958 -1.68556" rotation="-1.50367e-07 -85.478 1.01678e-05" nodeId="898" materialIds="68" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+          <Shape shapeId="215" name="Adesivo 5" translation="1.36942 1.58275 0.526024" scale="0.11 0.11 0.11" nodeId="899" materialIds="75" castsShadows="true" receiveShadows="true" distanceBlending="false"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="Pistao" translation="0 0 -0.525294" nodeId="900">
+        <TransformGroup name="hydraulicCutter" translation="0.7 0.039 2.21699" rotation="-90 -0 -6.06643e-21" scale="2 2 0.9" clipDistance="300" nodeId="901">
+          <Shape shapeId="216" name="Prata picao" nodeId="902" materialIds="26" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="217" name="Picao" nodeId="903" materialIds="26" castsShadows="true" receiveShadows="true"/>
+        </TransformGroup>
+        <TransformGroup name="hydraulicCutter" translation="-0.7 0.0386543 2.21699" rotation="-90 -0 -6.06643e-21" scale="2 2 0.9" clipDistance="300" nodeId="904">
+          <Shape shapeId="216" name="Prata picao" nodeId="905" materialIds="26" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="217" name="Picao" nodeId="906" materialIds="26" castsShadows="true" receiveShadows="true"/>
+        </TransformGroup>
+      </TransformGroup>
+    </Shape>
+    <Camera name="camera" translation="3.69921 1.05421 7.3141" rotation="-1.3764 39.8089 1.03501e-05" nodeId="907" fov="60" nearClip="0.1" farClip="10000" orthographicHeight="1"/>
+    <Light name="light" translation="5.936 2.9732 4.73637" rotation="-95.945 48.0589 -45.968" nodeId="908" type="directional" color="1 1 1" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.0012" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.0005" depthMapResolution="1024" shadowFarDistance="80" shadowExtrusionDistance="200" shadowPerspective="false" numShadowMapSplits="3" shadowMapSplitDistance0="16.5466" shadowMapSplitDistance1="35.9759" shadowMapSplitDistance2="80" shadowMapSplitDistance3="80" decayRate="4" range="500" scattering="true"/>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="350">
+      <Attribute name="MaxHandle" type="integer" value="659"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032edgeFBXASC032length" type="float" value="2"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032maxFBXASC032displace" type="float" value="20"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032method" type="integer" value="6"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032parametricFBXASC032subdivisionFBXASC032level" type="integer" value="5"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032smoothingFBXASC032on" type="boolean" value="true"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032useFBXASC032globalFBXASC032settings" type="boolean" value="true"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032viewFBXASC032dependent" type="boolean" value="true"/>
+    </UserAttribute>
+    <UserAttribute nodeId="351">
+      <Attribute name="MaxHandle" type="integer" value="659"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032edgeFBXASC032length" type="float" value="2"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032maxFBXASC032displace" type="float" value="20"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032method" type="integer" value="6"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032parametricFBXASC032subdivisionFBXASC032level" type="integer" value="5"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032smoothingFBXASC032on" type="boolean" value="true"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032useFBXASC032globalFBXASC032settings" type="boolean" value="true"/>
+      <Attribute name="mrFBXASC032displacementFBXASC032viewFBXASC032dependent" type="boolean" value="true"/>
+    </UserAttribute>
+    <UserAttribute nodeId="472">
+      <Attribute name="liw" type="boolean" value="false"/>
+    </UserAttribute>
+    <UserAttribute nodeId="528">
+      <Attribute name="liw" type="boolean" value="false"/>
+    </UserAttribute>
+    <UserAttribute nodeId="577">
+      <Attribute name="liw" type="boolean" value="false"/>
+    </UserAttribute>
+    <UserAttribute nodeId="584">
+      <Attribute name="liw" type="boolean" value="false"/>
+    </UserAttribute>
+    <UserAttribute nodeId="629">
+      <Attribute name="liw" type="boolean" value="false"/>
+    </UserAttribute>
+    <UserAttribute nodeId="670">
+      <Attribute name="liw" type="boolean" value="false"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>
